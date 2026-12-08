@@ -14,5 +14,1823 @@
     "maps_url": null,
     "maps_latlon": null,
     "overlay": null
+  },
+  {
+    "id": "man-a70c",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Coconut palm plantations in Limón Province",
+    "description": "Coconut palms are planted in gardens all over the country, but actual plantations – young palms in regular rows – are mostly found in Limón Province, with a few exceptions. The guide’s locations are around Batán and Matina, near Siquirres and at Sixaola on the Panamanian border.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-a70c.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.056030,-83.331513&heading=259",
+    "maps_latlon": [
+      10.05603,
+      -83.331513
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d6eb",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Coconut palms growing wild along the coasts",
+    "description": "Coconut palms have a tall, slightly curved trunk, a crown of long fronds and clusters of coconuts. Planted ones are in gardens everywhere, but palms growing wild mean a beach or the lowlands just behind it. On the Pacific coast they tend to look drier, taller and more wind-swept; on the Caribbean coast the surroundings are more humid and lush.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-d6eb.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.542382,-84.402337&heading=303",
+    "maps_latlon": [
+      9.542382,
+      -84.402337
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-05c2",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Bamboo planted along the shore of Lake Arenal",
+    "description": "Bamboo – tall, jointed stalks growing in dense clumps – is frequently planted for erosion control along the road that follows the shore of Lake Arenal.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-05c2.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.519701,-84.864728&heading=209",
+    "maps_latlon": [
+      10.519701,
+      -84.864728
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d9ae",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Large bamboo clumps in the Caribbean lowlands of Limón",
+    "description": "In the Caribbean lowlands bamboo typically grows as large, isolated, fountain-shaped clumps beside the road. The guide’s locations run from Las Horquetas and Guápiles to Siquirres and Batán.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-d9ae.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.205681,-83.667651&heading=4",
+    "maps_latlon": [
+      10.205681,
+      -83.667651
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-52ed",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Bamboo hedges around San José",
+    "description": "Around San José bamboo is often grown as a tall, trimmed hedge along property lines. By far most of the guide’s bamboo locations are in the Central Valley, between Alajuela, Heredia, San José and Cartago.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-52ed.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.921657,-84.131218&heading=344",
+    "maps_latlon": [
+      9.921657,
+      -84.131218
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-7fa9",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Cypress trees in the mountains north of San José",
+    "description": "Dark, dense cypress trees lining the road are found primarily in the mountains north of San José, above Heredia (around Concepción de San Rafael and towards Barva).",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-7fa9.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.059386,-84.070239&heading=86",
+    "maps_latlon": [
+      10.059386,
+      -84.070239
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-aded",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Poor Man’s Umbrella: Ruta 32 and northern Ruta 2",
+    "description": "Poor Man’s Umbrella (Gunnera) has huge round leaves and grows in the cloud forest of the central mountains. It is a good indicator for Ruta 32 through Braulio Carrillo National Park, north-east of San José, or for the northern part of Ruta 2 over Cerro de la Muerte. The guide’s map also has it near Poás and on the slopes of Irazú.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-aded.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-3d88",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Heliconia along humid forest roads",
+    "description": "Heliconia latispatha is the most common heliconia in Costa Rica: banana-like leaves with bright red and orange bracts, blooming in the wet season. It grows in humid forest, often on roadsides or in sunny second growth. Most of the guide’s locations are in the southern Pacific – the Osa Peninsula around Puerto Jiménez and the Golfito area – with more along the central Pacific slope.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-3d88.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.546678,-84.524261&heading=365",
+    "maps_latlon": [
+      9.546678,
+      -84.524261
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3fbe",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Yellow-flowered bushes on Ruta 239 to Santiago de Puriscal",
+    "description": "Lasianthaea fruticosa, a bush up to three metres high with yellow flowers, grows at rainforest edges. In the guide’s coverage it blossoms distinctively along Ruta 239 between Loma and Santiago de Puriscal, south-west of San José.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-3fbe.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.767830,-84.398810&heading=318",
+    "maps_latlon": [
+      9.76783,
+      -84.39881
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1a8a",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Tree dahlias on Ruta 2 between Cartago and San Isidro de El General",
+    "description": "Tree dahlias – tall stems with pale purple flowers – line Ruta 2 on the high stretch over Cerro de la Muerte, between Cartago and San Isidro de El General. This road is also often rainy or foggy.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-1a8a.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.500411,-83.704594&heading=10",
+    "maps_latlon": [
+      9.500411,
+      -83.704594
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-eb3e",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Purple ruellia flowers around San Vito",
+    "description": "Low purple ruellia flowers covering the roadside are remarkably frequent around San Vito (Coto Brus), in southern Puntarenas Province near the Panamanian border.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-eb3e.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=8.808547,-82.961065&heading=170",
+    "maps_latlon": [
+      8.808547,
+      -82.961065
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-dcce",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Brazilian red cloak west of San José",
+    "description": "Brazilian red cloak is an evergreen shrub with upright red flower spikes. It can appear anywhere, but in Street View it is mainly seen around San José – in the guide’s data mostly on the western side of the Central Valley, around La Guácima and Ciudad Colón and towards San Ramón.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-dcce.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.998110,-84.308043&heading=304",
+    "maps_latlon": [
+      9.99811,
+      -84.308043
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1708",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Citrus plantations in the north and on the Nicoya Peninsula",
+    "description": "Citrus trees are small to medium trees with shiny green leaves and round fruit, planted in regular rows. The guide’s plantations are in the far north – around La Cruz and Dos Ríos near the Nicaraguan border, and at Los Chiles – and in the hills of the southern Nicoya Peninsula around Hojancha and Nandayure.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-1708.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.996738,-85.375376&heading=175",
+    "maps_latlon": [
+      9.996738,
+      -85.375376
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-45ff",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Corn fields around Guápiles and Guácimo",
+    "description": "Corn fields are rare in Costa Rica and mostly limited to gardens. Larger fields are mainly found in the Caribbean lowlands around Guápiles and Guácimo, Limón Province, with another area at Santa Rita in Guanacaste.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-45ff.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.282247,-83.741320&heading=359",
+    "maps_latlon": [
+      10.282247,
+      -83.74132
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-cea4",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Mango trees: Orotina and the Gulf of Nicoya",
+    "description": "Mango trees are shady trees with a dense, dark green crown, loaded with fruit in season (June in the guide’s Orotina example). The guide’s locations are around Orotina and on the Nicoya Peninsula side of the gulf, around Lepanto and Nandayure, with a few more elsewhere in Guanacaste.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-cea4.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.942775,-85.019266&heading=196",
+    "maps_latlon": [
+      9.942775,
+      -85.019266
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3ecd",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Papaya fields around Guácimo",
+    "description": "Papaya is grown on small farms in the lowlands: skinny trunks that can get quite tall, big leaves at the top and the fruit hanging close to the trunk. Nearly all of the guide’s papaya fields are in Limón Province, around Guácimo and Jiménez.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-3ecd.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.240894,-83.718206&heading=273",
+    "maps_latlon": [
+      10.240894,
+      -83.718206
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-fbac",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White gravel roads: Nicoya Peninsula hills and the far south",
+    "description": "Some unpaved roads have a white gravel that stands out against the usual reddish soil. Besides the well-known white roads near Liberia, the guide finds them on mountain roads of the Nicoya Peninsula around Hojancha, and around the towns of southern Puntarenas Province: San Vito, Buenos Aires and Ciudad Neily.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-fbac.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.059199,-85.449699&heading=331",
+    "maps_latlon": [
+      10.059199,
+      -85.449699
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3e97",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Green bike lanes in San José",
+    "description": "San José has many bike lanes, painted green at junctions and paired with green “carril compartido” bike-lane signs. In the guide’s data they are all in the centre and the eastern districts of the capital.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-3e97.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.931080,-84.058686&heading=289",
+    "maps_latlon": [
+      9.93108,
+      -84.058686
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-78b4",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Curved-roof bus stops between Comunidad and Belén",
+    "description": "Bus stops come in many designs in Costa Rica, and whether they are regional still needs research. This one – a large curved roof on blue arched supports – stood out on the road between Comunidad and Belén, in Guanacaste.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-78b4.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.473666,-85.562901&heading=255",
+    "maps_latlon": [
+      10.473666,
+      -85.562901
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-040f",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Fence posts marked ICE in northern Guanacaste",
+    "description": "Many fences in Costa Rica have posts with a painted top. In a small area of northern Guanacaste the concrete posts carry the letters ICE (the national electricity institute); the guide’s locations are on the slopes of the Miravalles volcano near La Fortuna de Bagaces, and near Cañas.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-040f.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.695333,-85.191342&heading=121",
+    "maps_latlon": [
+      10.695333,
+      -85.191342
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-5fe9",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Blue street lamps in Heredia",
+    "description": "The vast majority of street lamps in Costa Rica are white and found all over the country. Blue lamp heads are instead found in the city of Heredia.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-5fe9.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.998819,-84.116717&heading=53",
+    "maps_latlon": [
+      9.998819,
+      -84.116717
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-0432",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Escazú street signs: purple and green",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. Escazú, west of San José, uses colourful signs with a rounded end, in purple or green, sometimes with a drawing on them.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-0432.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.921123,-84.139102&heading=107",
+    "maps_latlon": [
+      9.921123,
+      -84.139102
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-b0b1",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Santa Ana street signs: “Municipalidad de Santa Ana”",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. Santa Ana, west of San José, uses green signs (blue ones also exist) with a white frame, the municipal crest on the left, “Municipalidad de Santa Ana” on top and the district underneath.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-b0b1.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.933317,-84.199947&heading=103",
+    "maps_latlon": [
+      9.933317,
+      -84.199947
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-6b65",
+    "country": "CR",
+    "tier": "manual",
+    "title": "San Antonio de Belén street signs",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. San Antonio de Belén, north-west of San José, uses small white signs with black text and a five-digit code in the top left corner.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-6b65.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.979965,-84.182378&heading=28",
+    "maps_latlon": [
+      9.979965,
+      -84.182378
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-78ec",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Guadalupe street signs: arrow-shaped, always on a blue post",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. Guadalupe (Goicoechea), in the north-east of San José, uses white arrow-shaped signs with a black outline, “Distrito Guadalupe” underneath, and always a blue post.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-78ec.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jeB42p4IWMPf-jC5V2z1gg&viewpoint=9.944237,-84.054384&heading=193",
+    "maps_latlon": [
+      9.944237,
+      -84.054384
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-8d0a",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Moravia street signs: dark blue in the west, white in the east",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. In Moravia, north-east of San José, the signs are dark blue with the Moravia logo on the western side of the canton, while white signs with blue text are only found on the eastern side.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-8d0a.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=y-sPvmVm2q-GAfxfsKhdGA&viewpoint=9.962061,-84.047871&heading=196",
+    "maps_latlon": [
+      9.962061,
+      -84.047871
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-958e",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Curridabat street signs: tall narrow vertical posts",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. Curridabat, east of San José, marks its streets on tall, narrow vertical posts with the name written from top to bottom.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-958e.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.907253,-84.023272&heading=64",
+    "maps_latlon": [
+      9.907253,
+      -84.023272
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4d64",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Desamparados street signs: blue with a yellow arrow",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. Desamparados, south of San José, uses blue signs with white text and a yellow arrow, signed “Municipalidad de Desamparados”.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-4d64.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.901381,-84.064068&heading=33",
+    "maps_latlon": [
+      9.901381,
+      -84.064068
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-494e",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Tibás street signs: white with rounded corners and a black frame",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. Tibás, just north of San José, uses white signs with rounded corners and a thick black frame, the street name in bold black letters and “Municipalidad de Tibás” underneath.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-494e.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.958914,-84.078446&heading=317",
+    "maps_latlon": [
+      9.958914,
+      -84.078446
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-845d",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Alajuela street signs: white with the city crest",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. The city of Alajuela uses white signs with dark blue text and the red municipal crest on the left.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-845d.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.019547,-84.214240&heading=216",
+    "maps_latlon": [
+      10.019547,
+      -84.21424
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-8ea1",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Heredia street signs: two white versions",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. The city of Heredia has two versions: a white oval-cornered sign with a black frame and “Municipalidad de Heredia” under the street name, and a plain white sign with large black letters and a yellow strip underneath.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-8ea1.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BO6O-NMMqEu_5H3mWBd0QQ&viewpoint=9.999241,-84.128339&heading=104",
+    "maps_latlon": [
+      9.999241,
+      -84.128339
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-6356",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Santo Domingo street signs: always very rusty",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. Santo Domingo de Heredia, between Heredia and San José, uses white signs that are always very rusty.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-6356.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.979456,-84.091534&heading=260",
+    "maps_latlon": [
+      9.979456,
+      -84.091534
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-7288",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Tres Ríos (La Unión) street signs: green on ornate black posts",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. Tres Ríos, the seat of La Unión canton between San José and Cartago, uses green signs with white text and a white frame, mounted on black posts with wrought-iron scrolls and a ball on top.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-7288.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.913549,-83.996383&heading=66",
+    "maps_latlon": [
+      9.913549,
+      -83.996383
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-a679",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Cartago street signs: faded, on lamp posts with a globe",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. In the city of Cartago the signs hang from old-fashioned lamp posts topped with a globe, and are often so faded that they are blank.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-a679.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.864981,-83.915134&heading=220",
+    "maps_latlon": [
+      9.864981,
+      -83.915134
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2851",
+    "country": "CR",
+    "tier": "manual",
+    "title": "San Ramón street signs: black with white text",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. San Ramón, in Alajuela Province, uses narrow black signs with white capital letters.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-2851.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.087612,-84.469686&heading=144",
+    "maps_latlon": [
+      10.087612,
+      -84.469686
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-59c3",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Cañas street signs: simple plates on houses",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. Cañas, in Guanacaste Province, uses simple small white plates with black text, fixed to the walls of houses rather than to posts.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-59c3.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=14c6o8d92zg9RZvfH8fioQ&viewpoint=10.430162,-85.090332&heading=205",
+    "maps_latlon": [
+      10.430162,
+      -85.090332
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-b299",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Limón street signs: small white plates on any existing pole",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. The port city of Limón uses small white plates with black text, mounted on all kinds of existing poles.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-b299.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.992915,-83.029169&heading=107",
+    "maps_latlon": [
+      9.992915,
+      -83.029169
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2069",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Turrialba street signs: blue with rounded corners",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. Turrialba, in Cartago Province, uses blue signs with rounded corners, white text and “Municipalidad de Turrialba” underneath.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-2069.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.904701,-83.682795&heading=95",
+    "maps_latlon": [
+      9.904701,
+      -83.682795
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-8319",
+    "country": "CR",
+    "tier": "manual",
+    "title": "La Fortuna street signs: grey plates with a five-digit code",
+    "description": "Costa Rica has no nationwide street-name signs: addresses traditionally refer to landmarks, so most small towns have none, and the municipalities that do put up signs each use their own design, often with “Municipalidad de …” written on it. La Fortuna, the tourist town at the foot of the Arenal volcano in Alajuela Province, uses grey plates with black text and the code 21007 in the corner, on black posts often topped with an ADIFORT sign.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-8319.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.469779,-84.646074&heading=36",
+    "maps_latlon": [
+      10.469779,
+      -84.646074
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4505",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Black sign backs with a blue sticker around San José",
+    "description": "The backs of road signs are normally bare metal. In and around San José they can be painted black, mostly with a blue sticker; the guide’s locations are spread across the capital, in Tibás, Ipís, Zapote and Desamparados.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-4505.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.966048,-84.014396&heading=242",
+    "maps_latlon": [
+      9.966048,
+      -84.014396
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-39d5",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Blue sign backs in Tres Ríos",
+    "description": "The backs of road signs are normally bare metal. In Tres Ríos (La Unión), between San José and Cartago, they are painted light blue.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-39d5.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.910076,-83.986431&heading=246",
+    "maps_latlon": [
+      9.910076,
+      -83.986431
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-7ee5",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Green traffic lights and green solar panels in San José",
+    "description": "Junctions in San José and the nearby suburbs use green traffic-light poles and gantries, combined with green poles carrying a solar panel. The further from the city centre, the fewer green traffic lights there are, although the solar panels may still be around. A few green junctions also exist in Heredia.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-7ee5.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.930296,-84.072031&heading=183",
+    "maps_latlon": [
+      9.930296,
+      -84.072031
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-7b19",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Blue solar panel poles in Desamparados",
+    "description": "San José’s junctions use green poles with a solar panel. In Desamparados, on the southern side of the capital, the solar panel poles and solar street lamps can be blue instead.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-7b19.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.899973,-84.064880&heading=137",
+    "maps_latlon": [
+      9.899973,
+      -84.06488
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-dc72",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Metal cage trash baskets: San José and the south",
+    "description": "Household trash is put out in raised metal baskets that look like cages, of any size, shape, colour or pattern. They are mostly found in the Central Valley around San José and south of it (San Isidro de El General, Buenos Aires, Ciudad Neily), whereas barrels tend to be used further north and on the coasts.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-dc72.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.987433,-84.192298&heading=359",
+    "maps_latlon": [
+      9.987433,
+      -84.192298
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2dec",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Green barrels with a red inside around La Cruz",
+    "description": "Blue plastic barrels are the common trash barrel in Costa Rica. Green metal barrels with a red inside are instead found in the far north of Guanacaste, around La Cruz near the Nicaraguan border.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-2dec.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=11.039895,-85.667209&heading=95",
+    "maps_latlon": [
+      11.039895,
+      -85.667209
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-df63",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White barrels in Guápiles",
+    "description": "Blue plastic barrels are the common trash barrel in Costa Rica. White barrels are found especially in and around Guápiles, Limón Province.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-df63.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.205241,-83.784903&heading=247",
+    "maps_latlon": [
+      10.205241,
+      -83.784903
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-cf65",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Black trash boxes on the north coast of the Nicoya Peninsula",
+    "description": "Low black boxes with a lid, presumably for trash, stand in front of properties on the northern coast of the Nicoya Peninsula in Guanacaste – around Tamarindo and Villarreal, Brasilito and Flamingo.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-cf65.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.343726,-85.818452&heading=235",
+    "maps_latlon": [
+      10.343726,
+      -85.818452
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-6ca9",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Round concrete trash bins in Nosara",
+    "description": "In Nosara, on the Pacific coast of the Nicoya Peninsula (Guanacaste), trash bins are round concrete rings, often with a half-round lid.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-6ca9.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.970408,-85.660685&heading=311",
+    "maps_latlon": [
+      9.970408,
+      -85.660685
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-0f11",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Green trash bins in San Pablo and San Isidro de Heredia",
+    "description": "In San Pablo and San Isidro, east of the city of Heredia, public trash bins are green mesh baskets hanging from a frame under a small curved green roof.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-0f11.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.004189,-84.072090&heading=204",
+    "maps_latlon": [
+      10.004189,
+      -84.07209
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3aea",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Grecia trash bins: black with a colourful wave",
+    "description": "The town of Grecia, Alajuela Province, has its own public trash bins: a black “Basurero” bin with a colourful wave pattern, hanging in a black arched frame.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-3aea.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4VAmsaWGgRjb5OyPbxxHlw&viewpoint=10.074035,-84.312451&heading=220",
+    "maps_latlon": [
+      10.074035,
+      -84.312451
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-8949",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Blue concrete water pump boxes east of San José",
+    "description": "Blue concrete boxes housing water pumps, sometimes inside a blue fence, can be found around the Central Valley. Most of the guide’s locations are in Cartago Province, around Llano Grande north of Cartago and towards Paraíso and Turrialba. Elsewhere similar boxes sit at ground level with a hydrant on top.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-8949.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.936172,-83.920349&heading=90",
+    "maps_latlon": [
+      9.936172,
+      -83.920349
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-a137",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Yellow pole sticker in a T shape: the north-west",
+    "description": "Lower yellow pole stickers come in several layouts. A T shape – a horizontal number on top of a vertical one – is found in the north-west, primarily in Guanacaste and Alajuela provinces. It also turns up in southern Puntarenas Province, where the vertical part always has six digits (right-hand example).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-a137.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.471032,-85.175781&heading=198",
+    "maps_latlon": [
+      10.471032,
+      -85.175781
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-8932",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Yellow pole sticker with a single row of digits",
+    "description": "A small square yellow sticker with a single horizontal row of two or three digits appears in the most rural and drier areas, mainly in Guanacaste Province (for example around Nandayure and north of Santa Cruz), although it is also found elsewhere.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-8932.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.076598,-85.396121&heading=281",
+    "maps_latlon": [
+      10.076598,
+      -85.396121
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-fcfd",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Yellow pole sticker with two rows: southern Nicoya Peninsula",
+    "description": "A yellow sticker with two horizontal rows – a number above a second number or a letter – is found on the southern Nicoya Peninsula, around Paquera and Cóbano. The numbers seem to be the same ones used on the two-section vertical stickers.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-fcfd.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.700704,-85.026318&heading=161",
+    "maps_latlon": [
+      9.700704,
+      -85.026318
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-c041",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Yellow pole sticker with three rows: eastern Guanacaste and western Alajuela",
+    "description": "A yellow sticker with three horizontal rows of digits is commonly found in one specific area: eastern Guanacaste and western Alajuela, around Cañas, Abangares and Tilarán.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-c041.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.379325,-85.093271&heading=153",
+    "maps_latlon": [
+      10.379325,
+      -85.093271
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-9575",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Black pole sticker marked SR: Paquera to Jicaral",
+    "description": "Lower black pole stickers with yellow, mostly handwritten characters are typical of the Nicoya Peninsula. Those marked SR are extremely specific: they follow the road along the gulf side of the peninsula, from Paquera through Lepanto to Jicaral (Puntarenas Province).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-9575.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.953106,-85.029006&heading=55",
+    "maps_latlon": [
+      9.953106,
+      -85.029006
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2862",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Black pole sticker marked NC: Brasilito, Flamingo and Potrero",
+    "description": "Lower black pole stickers with yellow, mostly handwritten characters are typical of the Nicoya Peninsula. Those marked NC are extremely specific: they are found on the coast north of Tamarindo, around Brasilito, Flamingo and Potrero (Santa Cruz canton, Guanacaste).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-2862.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.458813,-85.770336&heading=182",
+    "maps_latlon": [
+      10.458813,
+      -85.770336
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-938a",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Black pole sticker marked PIN: Huacas to Tamarindo",
+    "description": "Lower black pole stickers with yellow, mostly handwritten characters are typical of the Nicoya Peninsula. Those marked PIN are extremely specific: they are found just inland of Tamarindo, around Huacas and Villarreal (Santa Cruz canton, Guanacaste).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-938a.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.331278,-85.743260&heading=348",
+    "maps_latlon": [
+      10.331278,
+      -85.74326
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-35a1",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White five-digit pole plate starting with 1: central San José",
+    "description": "White vertical pole plates with five black digits (often marked CNFL at the bottom) are found in and around San José. The first character narrows it down: plates starting with 1 are in the centre and south of the city of San José (1 on the guide’s map). Here the plate often carries a boxed letter instead of the first digit.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-35a1.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.936449,-84.088370&heading=194",
+    "maps_latlon": [
+      9.936449,
+      -84.08837
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d92f",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White five-digit pole plate starting with 2: western San José",
+    "description": "White vertical pole plates with five black digits (often marked CNFL at the bottom) are found in and around San José. The first character narrows it down: plates starting with 2 are west and south-west of the city centre, around Hatillo and Pavas and towards Alajuelita, with a second pocket around Curridabat in the east (2 on the guide’s map). Here the plate often carries a boxed letter instead of the first digit.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-d92f.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.915167,-84.125082&heading=141",
+    "maps_latlon": [
+      9.915167,
+      -84.125082
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-aa43",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White five-digit pole plate starting with 3: Desamparados and Ciudad Colón",
+    "description": "White vertical pole plates with five black digits (often marked CNFL at the bottom) are found in and around San José. The first character narrows it down: plates starting with 3 are on the southern side of San José, around Desamparados, with a second area at Ciudad Colón in the west and a small pocket at Calle Blancos (3 on the guide’s map). Here the plate often carries a boxed letter instead of the first digit.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-aa43.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.867546,-84.060496&heading=179",
+    "maps_latlon": [
+      9.867546,
+      -84.060496
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1761",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White five-digit pole plate starting with 4: Heredia",
+    "description": "White vertical pole plates with five black digits (often marked CNFL at the bottom) are found in and around San José. The first character narrows it down: plates starting with 4 are north-west of the capital, in and around Heredia, towards Santa Bárbara and San Antonio de Belén, with a small pocket in Guadalupe (4 on the guide’s map).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-1761.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.008865,-84.152026&heading=94",
+    "maps_latlon": [
+      10.008865,
+      -84.152026
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-7e7a",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White five-digit pole plate starting with 5: the outer ring",
+    "description": "White vertical pole plates with five black digits (often marked CNFL at the bottom) are found in and around San José. The first character narrows it down: plates starting with 5 form an outer ring in separate areas: north-west between Santa Bárbara and Alajuela, north-east around Coronado, and Alajuelita in the south (5 on the guide’s map).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-7e7a.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yZ3EjyebElDC6yjQf6_HOA&viewpoint=9.983628,-83.977693&heading=-27",
+    "maps_latlon": [
+      9.983628,
+      -83.977693
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-bb30",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White five-digit pole plate starting with 6: Santa Ana, Aserrí and Tres Ríos",
+    "description": "White vertical pole plates with five black digits (often marked CNFL at the bottom) are found in and around San José. The first character narrows it down: plates starting with 6 are found in three areas: the south-west around Escazú and Santa Ana, the south around Aserrí, and the east around Tres Ríos (6 on the guide’s map).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-bb30.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.928301,-84.188548&heading=188",
+    "maps_latlon": [
+      9.928301,
+      -84.188548
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-06db",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White five-digit pole plate starting with 7: Tibás, Guadalupe and the east",
+    "description": "White vertical pole plates with five black digits (often marked CNFL at the bottom) are found in and around San José. The first character narrows it down: plates starting with 7 are north and east of the city centre: from Tibás through Guadalupe and Mata de Plátano (Goicoechea), and further east towards the Cartago Province border north of Tres Ríos (7 on the guide’s map).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-06db.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.968255,-84.008759&heading=31",
+    "maps_latlon": [
+      9.968255,
+      -84.008759
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d5ff",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White five-digit pole plate starting with 8: Santo Domingo and Moravia",
+    "description": "White vertical pole plates with five black digits (often marked CNFL at the bottom) are found in and around San José. The first character narrows it down: plates starting with 8 are in a band north of the capital, from Santo Domingo de Heredia to Moravia, with a pocket further east around Rancho Redondo (8 on the guide’s map).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-d5ff.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.983616,-84.057462&heading=42",
+    "maps_latlon": [
+      9.983616,
+      -84.057462
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-f749",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White pole plate with a boxed letter A: central San José",
+    "description": "White vertical pole plates with five black digits (often marked CNFL at the bottom) are found in and around San José. The first character narrows it down: Where the plate would start with 1, 2 or 3, it usually carries a boxed letter above the number instead (A, D, E, H, T or U), and each letter has its own zone. A is the centre of San José.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-f749.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.928727,-84.094594&heading=334",
+    "maps_latlon": [
+      9.928727,
+      -84.094594
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-fcd9",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White pole plate with a boxed letter D: Desamparados",
+    "description": "White vertical pole plates with five black digits (often marked CNFL at the bottom) are found in and around San José. The first character narrows it down: Where the plate would start with 1, 2 or 3, it usually carries a boxed letter above the number instead (A, D, E, H, T or U), and each letter has its own zone. D is Desamparados, on the southern side of San José.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-fcd9.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.867546,-84.060496&heading=179",
+    "maps_latlon": [
+      9.867546,
+      -84.060496
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-9f1e",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White pole plate with a boxed letter E: Curridabat",
+    "description": "White vertical pole plates with five black digits (often marked CNFL at the bottom) are found in and around San José. The first character narrows it down: Where the plate would start with 1, 2 or 3, it usually carries a boxed letter above the number instead (A, D, E, H, T or U), and each letter has its own zone. E is the south-east of the capital, around Curridabat.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-9f1e.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.914953,-84.022064&heading=71",
+    "maps_latlon": [
+      9.914953,
+      -84.022064
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-761d",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White pole plate with a boxed letter H: Guadalupe to Ipís",
+    "description": "White vertical pole plates with five black digits (often marked CNFL at the bottom) are found in and around San José. The first character narrows it down: Where the plate would start with 1, 2 or 3, it usually carries a boxed letter above the number instead (A, D, E, H, T or U), and each letter has its own zone. H is the north-east of the capital, from Guadalupe through Ipís towards Rancho Redondo (Goicoechea).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-761d.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.968255,-84.008759&heading=31",
+    "maps_latlon": [
+      9.968255,
+      -84.008759
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-6df6",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White pole plate with a boxed letter T: Ciudad Colón",
+    "description": "White vertical pole plates with five black digits (often marked CNFL at the bottom) are found in and around San José. The first character narrows it down: Where the plate would start with 1, 2 or 3, it usually carries a boxed letter above the number instead (A, D, E, H, T or U), and each letter has its own zone. T is Ciudad Colón (Mora), at the western end of the metropolitan area.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-6df6.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.907921,-84.238794&heading=148",
+    "maps_latlon": [
+      9.907921,
+      -84.238794
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e8a2",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White pole plate with a boxed letter U: Escazú",
+    "description": "White vertical pole plates with five black digits (often marked CNFL at the bottom) are found in and around San José. The first character narrows it down: Where the plate would start with 1, 2 or 3, it usually carries a boxed letter above the number instead (A, D, E, H, T or U), and each letter has its own zone. U is the west of the capital, around Escazú.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-e8a2.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.931815,-84.148481&heading=232",
+    "maps_latlon": [
+      9.931815,
+      -84.148481
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-986e",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Empty white pole plate holders in Coronado",
+    "description": "The white five-digit pole plates of the San José area sit in a clear plastic cover strapped to the pole. Around San Antonio and San Isidro de Coronado, north-east of San José, some of them are missing the number and consist only of the empty cover.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-986e.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.977283,-84.006163&heading=339",
+    "maps_latlon": [
+      9.977283,
+      -84.006163
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-639d",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White pole plates with boxed X and Y in San José",
+    "description": "In San José some white pole plates carry two columns of digits side by side, headed by a boxed X and a boxed Y. They are mostly found together with the plates headed by a boxed A, in the centre of the capital.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-639d.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.924035,-84.106131&heading=268",
+    "maps_latlon": [
+      9.924035,
+      -84.106131
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-c724",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White pole sticker with a blue horizontal number: Acosta, south of San José",
+    "description": "An extremely specific white sticker: two vertical sections of black digits with a blue horizontal number in the middle. It is found in the south of San José Province, around San Ignacio de Acosta.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-c724.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.797727,-84.154885&heading=249",
+    "maps_latlon": [
+      9.797727,
+      -84.154885
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-6993",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White two-section sticker on round or octagonal concrete poles: San Carlos lowlands",
+    "description": "A narrow white sticker in two sections, with a varying number of digits per section, on round or octagonal concrete poles. The guide files it under central Heredia Province, but its locations lie mostly in northern Alajuela Province: around La Fortuna, Florencia and Río Cuarto.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-6993.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.438472,-84.170302&heading=136",
+    "maps_latlon": [
+      10.438472,
+      -84.170302
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-8460",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White painted pole marking in Grecia",
+    "description": "In the town of Grecia, Alajuela Province, poles carry a tall white painted panel with faint vertical digits separated by short lines.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-8460.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.055444,-84.311005&heading=15",
+    "maps_latlon": [
+      10.055444,
+      -84.311005
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2cc2",
+    "country": "CR",
+    "tier": "manual",
+    "title": "White pole sticker with an A-number in Zarcero",
+    "description": "In Zarcero, Alajuela Province, poles carry a white sticker with a large vertical code starting with A (A0064, A0338) and small text along the edge.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-2cc2.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.189130,-84.389206&heading=12",
+    "maps_latlon": [
+      10.18913,
+      -84.389206
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-8867",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Narrow white ESPH pole sticker in Heredia",
+    "description": "In the city of Heredia poles carry a very narrow white sticker with a long vertical number in sections and the letters ESPH – the local utility – at the top.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-8867.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.999812,-84.116725&heading=50",
+    "maps_latlon": [
+      9.999812,
+      -84.116725
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3819",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Blue pole stickers in Aguas Claras",
+    "description": "Blue pole stickers with white digits are only found in the very small town of Aguas Claras (Upala canton), in north-western Alajuela Province.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-3819.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=r7d6Q3px7m-MWiKrNvtfDg&viewpoint=10.815640,-85.185998&heading=198",
+    "maps_latlon": [
+      10.81564,
+      -85.185998
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-11af",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Pole bottoms painted as the Costa Rican flag",
+    "description": "People often paint the pole outside their house, and plain yellow pole bottoms appear nearly everywhere. Poles painted with the blue, white and red bands of the Costa Rican flag are most common in the Central Valley: in the guide’s data around San José (Desamparados) and Cartago, and as far as Tucurrique.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-11af.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.899231,-84.002368&heading=123",
+    "maps_latlon": [
+      9.899231,
+      -84.002368
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3c18",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Blue pole bottoms in Golfito",
+    "description": "Pole bottoms painted plain blue can be found most conveniently in Golfito, in southern Puntarenas Province. A few are also strewn across San José.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-3c18.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=8.627494,-83.155715&heading=156",
+    "maps_latlon": [
+      8.627494,
+      -83.155715
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-18a1",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Red pole bottoms in Heredia",
+    "description": "Pole bottoms painted red, sometimes with a yellow band, are an extremely specific pole paint found especially in the city of Heredia.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-18a1.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.001855,-84.121621&heading=49",
+    "maps_latlon": [
+      10.001855,
+      -84.121621
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-6225",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Pink pole bottoms on one road in La Uruca, San José",
+    "description": "Pole bottoms painted pink, some with flowers, are found on a single road in the north-west of San José, in the La Uruca district.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-6225.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.962475,-84.151294&heading=72",
+    "maps_latlon": [
+      9.962475,
+      -84.151294
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-82d6",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Spiky roof-edge ornaments: southern Puntarenas",
+    "description": "Roofs are sometimes decorated with small spiky ornaments along the ridge and the edges. They are most frequent in southern Puntarenas Province – around Ciudad Neily and Paso Canoas, San Vito and Golfito – and also turn up around San Isidro de El General and in parts of the Central Valley near Alajuela.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-82d6.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=8.663980,-83.029548&heading=313",
+    "maps_latlon": [
+      8.66398,
+      -83.029548
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4ab7",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Giraffe-pattern pillars in southern Puntarenas",
+    "description": "In southern Puntarenas Province, houses are often decorated with pillars – sometimes twisted – covered in a giraffe-like pattern of brown patches on a light background. They are not exclusive to the region, but most are around Ciudad Neily, Paso Canoas and Río Claro.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-4ab7.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=8.669557,-83.045648&heading=23",
+    "maps_latlon": [
+      8.669557,
+      -83.045648
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-ff6e",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Foggy coverage on the high mountain roads",
+    "description": "Fog, often together with rain, is found on the high-elevation roads of the central mountains: the slopes of the Irazú volcano north of Cartago, Ruta 2 south of Cartago and over Cerro de la Muerte, and the roads above Heredia and Alajuela.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-ff6e.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.953882,-83.862600&heading=325",
+    "maps_latlon": [
+      9.953882,
+      -83.8626
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-c53f",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Sunset coverage on the Osa Peninsula coast road",
+    "description": "The most recognisable sunset coverage is the coast road of the Osa Peninsula beyond Puerto Jiménez (Puntarenas Province): the sun is noticeably low, and the road gets beachier and darker the further you go. Fences with yellow-topped posts also line this road.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-c53f.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=8.436772,-83.412372&heading=228",
+    "maps_latlon": [
+      8.436772,
+      -83.412372
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-7d4c",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Sunset coverage on Ruta 18 and the Puente La Amistad",
+    "description": "Ruta 18 and its long bridge over the Tempisque river, the Puente La Amistad, which connects the Nicoya Peninsula to the mainland, were captured at sunset with the sun low over the water.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-7d4c.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.234562,-85.084224&heading=267",
+    "maps_latlon": [
+      10.234562,
+      -85.084224
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e69a",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Sunset coverage on two roads near Guápiles",
+    "description": "There are two sunset roads in Limón Province around Guápiles: a western one near La Rita that partly drives through a pineapple plantation, and an eastern one around Río Jiménez that passes through small towns.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-e69a.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.398074,-83.826311&heading=250",
+    "maps_latlon": [
+      10.398074,
+      -83.826311
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2cbc",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Sunset at the end of a rainforest road in Matina",
+    "description": "On a rainforest road starting from the Limón side, in Matina canton, a pretty decent sunset can be seen towards the end of the road.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-2cbc.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.969584,-83.245845&heading=269",
+    "maps_latlon": [
+      9.969584,
+      -83.245845
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e706",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Pink dusk sky in San Vito",
+    "description": "The town of San Vito (Coto Brus), in southern Puntarenas Province, was captured at dusk under a pink and purple sky, with the street lights already on.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-e706.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=8.821129,-82.969194&heading=255",
+    "maps_latlon": [
+      8.821129,
+      -82.969194
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-bd5f",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Red tuk-tuks around Puerto Viejo de Talamanca",
+    "description": "Red tuk-tuks drive in and around Puerto Viejo de Talamanca, in the southernmost part of Limón Province on the Caribbean coast.",
+    "category": "culture",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-bd5f.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.658157,-82.752286&heading=328",
+    "maps_latlon": [
+      9.658157,
+      -82.752286
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-ed32",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Green pipe beside the road south of Santa Rita",
+    "description": "South of Santa Rita, in north-eastern Alajuela Province (Pital district of San Carlos), a green pipe lies along the roadside.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-ed32.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=10.697416,-84.190914&heading=345",
+    "maps_latlon": [
+      10.697416,
+      -84.190914
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-f4ef",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Blue siren above the Google car in Ciudad Colón",
+    "description": "In the town of Ciudad Colón, west of San José, looking straight up shows a blurred blue shape above the car that looks like a police siren.",
+    "category": "car",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-f4ef.webp",
+    "maps_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=9.916596,-84.242824&heading=172",
+    "maps_latlon": [
+      9.916596,
+      -84.242824
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-7760",
+    "country": "CR",
+    "tier": "manual",
+    "title": "Las Catalinas: a Mediterranean-style hill town",
+    "description": "Las Catalinas, on the coast north of the Nicoya Peninsula (Santa Cruz canton, Guanacaste), is a newly built tourist town inspired by historic Mediterranean coastal hill towns and old Latin American towns: white and ochre plastered houses with balconies and tiled roofs.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1SSIUWXLz0MifRAsq3NuTayV3CYO_k-NB00rQcHP57ms/edit",
+    "extracted_at": "2026-12-08T09:17:41.125751+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/CR/images/man-7760.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
   }
 ]
