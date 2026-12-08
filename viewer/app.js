@@ -26,6 +26,9 @@ const etat = {
   // `advanced` by the build — are shown only when the visitor asks for them. Set from
   // the saved preference further down, once the checkbox exists.
   carAvancees: false,
+  // Country code whose regional metas fill the gallery in place of the clicked
+  // point's results, '' outside that view. See `ouvrirVuePays`.
+  vuePays: '',
 };
 
 const carte = L.map('carte', { worldCopyJump: true }).setView([25, 15], 3);
@@ -43,6 +46,19 @@ const pointInterroge = L.layerGroup().addTo(carte);
 // pinned, the red of the hover and the blue of the point always stay readable on top.
 carte.createPane('epingles').style.zIndex = 399;
 const epingles = L.layerGroup().addTo(carte);
+// Outlines of a country's regional metas (see `ouvrirVuePays`), below the pins: they
+// are the backdrop the visitor picks an area from, so pins, hover and point all draw
+// over them. Canvas rather than SVG: Canada alone has five hundred of them. The pane
+// lets every click through, whatever the renderer does with its events — the whole
+// point of the outlines is to show where to click.
+carte.createPane('contours-pays').style.zIndex = 398;
+carte.getPane('contours-pays').style.pointerEvents = 'none';
+const contoursPays = L.layerGroup().addTo(carte);
+const rendusContours = L.canvas({ pane: 'contours-pays' });
+// Dark slate, thin and barely filled: a map of a hundred overlapping areas has to
+// stay readable, and none of the colours already taken (hover red, point blue, the
+// pin palette) may be reused for something that means "every area at once".
+const COULEUR_CONTOURS = '#33415c';
 // Blue, and not the site's red accent: that one already highlights a meta's
 // footprint on hover, and the marker would blend into what it is supposed to stand
 // out from. The same blue as the drawing tool's ground truth
@@ -316,6 +332,11 @@ let generation = 0;
 // handling. Two copies of this logic would end up drifting apart.
 async function allerAuPoint(lon, lat) {
   const generationDuClic = ++generation;
+  // A new point always leaves the country view: the outlines are there to pick an
+  // area, and clicking one is precisely asking for that point's metas.
+  etat.vuePays = '';
+  contoursPays.clearLayers();
+  bandeauPays.hidden = true;
   document.getElementById('accueil').hidden = true;
   document.getElementById('filtres').hidden = false;
   etat.chargement = true;
@@ -436,9 +457,15 @@ function afficherSquelettes() {
   montrer({ chargement: true });
 }
 
+// What the filters apply to: the clicked point's results, or every regional meta of
+// the country being browsed.
+function source() {
+  return etat.vuePays ? metasRegionalesDe(etat.vuePays) : etat.resultats;
+}
+
 function visibles() {
   const terme = etat.recherche.trim().toLowerCase();
-  return etat.resultats.filter((meta) => {
+  return source().filter((meta) => {
     if (meta.advanced && !etat.carAvancees) return false;
     if (etat.categorie && meta.category !== etat.categorie) return false;
     // Strict match, like the category filter: "Intermediate" shows the Intermediate
@@ -729,15 +756,20 @@ for (const [mode, bouton] of Object.entries(boutonsCombinaison)) {
 
 function rendre() {
   const metas = visibles();
+  majBandeauPays();
+  dessinerContoursPays(metas);
   if (!metas.length) {
     // Results exist but every one of them is an advanced car meta, hidden by
     // default: say where they went rather than claim the point is empty.
-    const seulementAvancees = etat.resultats.length && !etat.carAvancees
-      && etat.resultats.every((meta) => meta.advanced);
+    const sources = source();
+    const seulementAvancees = sources.length && !etat.carAvancees
+      && sources.every((meta) => meta.advanced);
     let message = 'No meta covers this point.';
     if (seulementAvancees) {
-      message = 'Only advanced car metas cover this point — enable them above to see them.';
-    } else if (etat.resultats.length) {
+      message = etat.vuePays
+        ? 'Only advanced car metas here — enable them above to see them.'
+        : 'Only advanced car metas cover this point — enable them above to see them.';
+    } else if (sources.length) {
       message = 'No meta matches this filter.';
     }
     montrer({ message });
@@ -753,6 +785,123 @@ function rendre() {
     // The count of the one that remains already says everything.
     groupe.element.hidden = !siennes.length;
   }
+}
+
+// --- Every regional meta of a country --------------------------------------------
+//
+// A click only lists the metas covering that exact point, so the small regional
+// areas go unnoticed unless one happens to click inside them. This view lists all of
+// a country's regional metas at once and outlines them on the map: the visitor spots
+// the areas, then clicks one to come back to the ordinary point query.
+
+const bandeauPays = document.getElementById('vue-pays');
+
+let nomsPays = null;
+try {
+  nomsPays = new Intl.DisplayNames(['en'], { type: 'region' });
+} catch (_erreur) {
+  // old browser: the code stands in for the name
+}
+function nomPays(code) {
+  try {
+    return (nomsPays && nomsPays.of(code)) || code;
+  } catch (_erreur) {
+    return code; // not a region code Intl knows
+  }
+}
+
+// Built once per country and kept: the country file never changes during a visit.
+// In the index's order, i.e. by increasing area — the smallest areas, the very ones
+// a click misses, come first.
+const regionalesParPays = new Map();
+function metasRegionalesDe(code) {
+  if (regionalesParPays.has(code)) return regionalesParPays.get(code);
+  const { metas } = etat.pays.get(code);
+  const ids = new Set(etat.index.filter((ligne) => ligne[1] === code).map(([id]) => id));
+  // A meta absent from the index (no footprint) would never come up on a click;
+  // listed last rather than lost.
+  for (const id of Object.keys(metas)) ids.add(id);
+  const regionales = [...ids]
+    .filter((id) => metas[id] && metas[id].scope === 'regional')
+    .map((id) => ({ id, code, ...metas[id] }));
+  regionalesParPays.set(code, regionales);
+  return regionales;
+}
+
+// The count the button announces is the one the gallery will show before any filter:
+// the advanced car metas count only when they are enabled.
+function nombreRegionales(code) {
+  return metasRegionalesDe(code).filter((meta) => !meta.advanced || etat.carAvancees).length;
+}
+
+function majBandeauPays() {
+  const elements = [];
+  if (etat.vuePays) {
+    const titre = document.createElement('span');
+    titre.className = 'vue-pays-titre';
+    titre.textContent = `All regional metas in ${nomPays(etat.vuePays)}`;
+    const retour = document.createElement('button');
+    retour.type = 'button';
+    retour.className = 'pastille';
+    retour.textContent = '← Back to the clicked point';
+    retour.addEventListener('click', fermerVuePays);
+    elements.push(titre, retour);
+  } else {
+    // One button per country among the results: a click on a border can concern two.
+    // A country without regional metas gets none — the button would open an empty list.
+    for (const code of new Set(etat.resultats.map((meta) => meta.code))) {
+      if (!etat.pays.has(code)) continue;
+      const nombre = nombreRegionales(code);
+      if (!nombre) continue;
+      const bouton = document.createElement('button');
+      bouton.type = 'button';
+      bouton.className = 'pastille';
+      bouton.textContent = `Show all regional metas in ${nomPays(code)} (${nombre})`;
+      bouton.addEventListener('click', () => ouvrirVuePays(code));
+      elements.push(bouton);
+    }
+  }
+  bandeauPays.replaceChildren(...elements);
+  bandeauPays.hidden = !elements.length;
+}
+
+// The outlines follow the gallery: what a filter hides from the list leaves the map
+// too, so that "Pro" or a search narrows both at once.
+function dessinerContoursPays(metas) {
+  contoursPays.clearLayers();
+  if (!etat.vuePays) return;
+  const { geometries } = etat.pays.get(etat.vuePays);
+  // Several metas often share one footprint: drawn once, otherwise the fill of a
+  // shared area would darken with every meta stacked on it.
+  const empreintes = [...new Set(metas.map((meta) => meta.geom))];
+  // The fill fades as the areas multiply: twenty overlapping provinces at a fixed
+  // opacity turned southern Canada into a dark slab hiding the base map.
+  const nombre = empreintes.length;
+  L.geoJSON(empreintes.map((empreinte) => geometries[empreinte]), {
+    interactive: false, // see `basculerEpingle`
+    renderer: rendusContours,
+    color: COULEUR_CONTOURS,
+    weight: 1.2,
+    opacity: nombre > 100 ? 0.5 : 0.8,
+    fillOpacity: Math.min(0.07, Math.max(0.015, 2 / nombre)),
+  }).addTo(contoursPays);
+}
+
+function ouvrirVuePays(code) {
+  // Same safety rail as for the filters: nothing displayable is on screen.
+  if (etat.chargement || etat.erreur) return;
+  etat.vuePays = code;
+  rendre();
+  document.getElementById('galerie').scrollTop = 0;
+  const contour = etat.pays.get(code).outline;
+  if (contour) carte.fitBounds(L.geoJSON(contour).getBounds(), { padding: [16, 16] });
+}
+
+// Back to the clicked point's results, which were kept aside all along. The map is
+// left where it is: the point marker is still on it.
+function fermerVuePays() {
+  etat.vuePays = '';
+  rendre();
 }
 
 function ouvrirLoupe(meta) {

@@ -193,6 +193,19 @@ body {
    `display: none` the hidden attribute gets from the browser stylesheet. */
 .grille[hidden] { display: none; }
 
+/* Country view switch, above the sections: after a click, a button per country;
+   inside the view, its title and the way back. */
+#vue-pays {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--trait);
+}
+#vue-pays[hidden] { display: none; }
+.vue-pays-titre { font-weight: 600; font-size: 13px; margin-right: auto; }
+
 /* Header of a scope section. Sections stay expanded by default; we replace the
    native triangle with our own because `display: flex` on a <summary> hides the
    marker on some browsers — drawing it ourselves gives the same rendering
