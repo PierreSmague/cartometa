@@ -1615,5 +1615,4189 @@
     "maps_url": null,
     "maps_latlon": null,
     "overlay": null
+  },
+  {
+    "id": "man-d95f",
+    "country": "RU",
+    "tier": "manual",
+    "title": "C-type brake light – Leningrad Oblast",
+    "description": "Brake light types describe how the Google blur covers the brake light of the Google car. They only exist with a long antenna. C-type: the brake light is exposed on both sides of the antenna (sometimes unevenly). Within the north-west, long-antenna coverage in Leningrad Oblast commonly shows a C-type brake light, whereas neighbouring Karelia commonly shows a B-type. On the author’s map the C-type covers the Karelian Isthmus around Vyborg, the south-west (Kingisepp, Slantsy, Luga) and the east of the oblast (Tikhvin, Boksitogorsk, Podporozhye). Brake light types are not 100% reliable – the light is sometimes fully hidden or fully exposed, and a frame can occasionally show another type – so confirm with the antenna, smudges or other clues.",
+    "category": "car",
+    "source_url": "https://docs.google.com/document/d/1ti2ymBTk_pqo5mPSXZnROxm30pLPWfM8Xm3NmojQxqg/edit",
+    "extracted_at": "2026-12-08T08:48:31.734073+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-d95f.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-7ef5",
+    "country": "RU",
+    "tier": "manual",
+    "title": "B-type brake light – Republic of Karelia",
+    "description": "Brake light types describe how the Google blur covers the brake light of the Google car. They only exist with a long antenna. B-type: the brake light is briefly exposed to the left of the antenna. Long-antenna coverage in the Republic of Karelia commonly shows a B-type brake light, whereas Leningrad Oblast to the south commonly shows a C-type. The B-type goes together with the Karelia and Vologda smudges of 2013. On the author’s map it follows the roads of western and central Karelia, from the northern shore of Lake Ladoga (Sortavala) north through Medvezhyegorsk to Kostomuksha, Kalevala and Loukhi. Brake light types are not 100% reliable – the light is sometimes fully hidden or fully exposed, and a frame can occasionally show another type – so confirm with the antenna, smudges or other clues.",
+    "category": "car",
+    "source_url": "https://docs.google.com/document/d/1ti2ymBTk_pqo5mPSXZnROxm30pLPWfM8Xm3NmojQxqg/edit",
+    "extracted_at": "2026-12-08T08:48:31.734073+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-7ef5.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-508f",
+    "country": "RU",
+    "tier": "manual",
+    "title": "B-type brake light – northern Pskov Oblast (Gdov and Strugi Krasnye roads)",
+    "description": "Brake light types describe how the Google blur covers the brake light of the Google car. They only exist with a long antenna. B-type: the brake light is briefly exposed to the left of the antenna. In Pskov Oblast the brake light type splits the long-antenna coverage into clusters. The B-type marks the northern cluster: the road from Pskov north to Gdov along Lake Peipus, and the roads around Strugi Krasnye. The south-west of the oblast is A-type and the rest C-type. Brake light types are not 100% reliable – the light is sometimes fully hidden or fully exposed, and a frame can occasionally show another type – so confirm with the antenna, smudges or other clues.",
+    "category": "car",
+    "source_url": "https://docs.google.com/document/d/1ti2ymBTk_pqo5mPSXZnROxm30pLPWfM8Xm3NmojQxqg/edit",
+    "extracted_at": "2026-12-08T08:48:31.734073+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-508f.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-60dc",
+    "country": "RU",
+    "tier": "manual",
+    "title": "A-type brake light – south-western Pskov Oblast (Ostrov–Opochka–Sebezh)",
+    "description": "Brake light types describe how the Google blur covers the brake light of the Google car. They only exist with a long antenna. A-type: the brake light is briefly exposed to the right of the antenna. The A-type is the rarest and most useful brake light type. In Pskov Oblast it marks the south-western cluster: the road from Ostrov south through Opochka to Sebezh and the Latvian and Belarusian borders, with its western branches. The northern cluster of the oblast (Gdov, Strugi Krasnye) is B-type and the remaining roads are C-type. Brake light types are not 100% reliable – the light is sometimes fully hidden or fully exposed, and a frame can occasionally show another type – so confirm with the antenna, smudges or other clues.",
+    "category": "car",
+    "source_url": "https://docs.google.com/document/d/1ti2ymBTk_pqo5mPSXZnROxm30pLPWfM8Xm3NmojQxqg/edit",
+    "extracted_at": "2026-12-08T08:48:31.734073+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-60dc.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-2b73",
+    "country": "RU",
+    "tier": "manual",
+    "title": "C-type brake light – western, central and southern Pskov Oblast",
+    "description": "Brake light types describe how the Google blur covers the brake light of the Google car. They only exist with a long antenna. C-type: the brake light is exposed on both sides of the antenna (sometimes unevenly). In Pskov Oblast the C-type is what remains once the two useful clusters are set aside (B-type in the north, A-type in the south-west): the Pskov–Izborsk–Pechory road, the Ostrov–Porkhov road, the east–west road through Idritsa, Pustoshka and Velikiye Luki, and the far south around Nevel and Usvyaty. It is the least distinctive of the three types. Brake light types are not 100% reliable – the light is sometimes fully hidden or fully exposed, and a frame can occasionally show another type – so confirm with the antenna, smudges or other clues.",
+    "category": "car",
+    "source_url": "https://docs.google.com/document/d/1ti2ymBTk_pqo5mPSXZnROxm30pLPWfM8Xm3NmojQxqg/edit",
+    "extracted_at": "2026-12-08T08:48:31.734073+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-2b73.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-9522",
+    "country": "RU",
+    "tier": "manual",
+    "title": "A-type brake light – the two roads around Borovichi (Novgorod Oblast)",
+    "description": "Brake light types describe how the Google blur covers the brake light of the Google car. They only exist with a long antenna. A-type: the brake light is briefly exposed to the right of the antenna. In Tver and Novgorod oblasts, the two roads either side of Borovichi, in Novgorod Oblast, are the only A-type brake light: one runs north-west from Borovichi through Lyubytino towards Malaya Vishera, the other east towards Pestovo. Everything else in the two oblasts is B-type or C-type. Brake light types are not 100% reliable – the light is sometimes fully hidden or fully exposed, and a frame can occasionally show another type – so confirm with the antenna, smudges or other clues.",
+    "category": "car",
+    "source_url": "https://docs.google.com/document/d/1ti2ymBTk_pqo5mPSXZnROxm30pLPWfM8Xm3NmojQxqg/edit",
+    "extracted_at": "2026-12-08T08:48:31.734073+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-9522.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-8313",
+    "country": "RU",
+    "tier": "manual",
+    "title": "B-type brake light – Novgorod Oblast and northern Tver Oblast",
+    "description": "Brake light types describe how the Google blur covers the brake light of the Google car. They only exist with a long antenna. B-type: the brake light is briefly exposed to the left of the antenna. In Tver and Novgorod oblasts the B-type covers Novgorod Oblast (south of Veliky Novgorod around Shimsk, Soltsy and Staraya Russa, and the northern road through Lyubytino and Khvoynaya) and the north of Tver Oblast (Torzhok, north of Tver city, the road from Vyshny Volochyok through Maksatikha to Bezhetsk, and a road north of Toropets). The C-type exists only in the south of Tver Oblast, and the A-type only around Borovichi. Brake light types are not 100% reliable – the light is sometimes fully hidden or fully exposed, and a frame can occasionally show another type – so confirm with the antenna, smudges or other clues.",
+    "category": "car",
+    "source_url": "https://docs.google.com/document/d/1ti2ymBTk_pqo5mPSXZnROxm30pLPWfM8Xm3NmojQxqg/edit",
+    "extracted_at": "2026-12-08T08:48:31.734073+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-8313.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-ea6e",
+    "country": "RU",
+    "tier": "manual",
+    "title": "C-type brake light – southern Tver Oblast",
+    "description": "Brake light types describe how the Google blur covers the brake light of the Google car. They only exist with a long antenna. C-type: the brake light is exposed on both sides of the antenna (sometimes unevenly). In Tver Oblast the C-type brake light exists only in the south, which splits the oblast in two: around Tver, Staritsa, Rzhev and Zubtsov and towards Kimry, and in the south-west around Zapadnaya Dvina and towards Bely. The author’s data also shows a short C-type stretch west of Soltsy, on the Novgorod–Pskov border. The north of Tver Oblast and Novgorod Oblast are B-type. Brake light types are not 100% reliable – the light is sometimes fully hidden or fully exposed, and a frame can occasionally show another type – so confirm with the antenna, smudges or other clues.",
+    "category": "car",
+    "source_url": "https://docs.google.com/document/d/1ti2ymBTk_pqo5mPSXZnROxm30pLPWfM8Xm3NmojQxqg/edit",
+    "extracted_at": "2026-12-08T08:48:31.734073+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-ea6e.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-c089",
+    "country": "RU",
+    "tier": "manual",
+    "title": "B-type antenna with A-type brake light – Yaroslavl, Ivanovo, Vladimir and southern Siberia",
+    "description": "Brake light types describe how the Google blur covers the brake light of the Google car. They only exist with a long antenna. A-type: the brake light is briefly exposed to the right of the antenna. The main clusters of the B-type long antenna have an A-type brake light: the dense coverage of Yaroslavl, Ivanovo and Vladimir oblasts (reaching the edge of Kostroma Oblast), and in Siberia the roads of Tuva, Khakassia, Krasnoyarsk Krai and Irkutsk Oblast (around Tulun, Bratsk, Ust-Ilimsk and Ust-Kut). The rare B-type antenna found elsewhere has another brake light: B-type in the cities of the southern Urals, C-type in Vyborg, Cherepovets and Vologda. Brake light types are not 100% reliable – the light is sometimes fully hidden or fully exposed, and a frame can occasionally show another type – so confirm with the antenna, smudges or other clues.",
+    "category": "car",
+    "source_url": "https://docs.google.com/document/d/1ti2ymBTk_pqo5mPSXZnROxm30pLPWfM8Xm3NmojQxqg/edit",
+    "extracted_at": "2026-12-08T08:48:31.734073+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-c089.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-7ea5",
+    "country": "RU",
+    "tier": "manual",
+    "title": "B-type antenna with B-type brake light – cities of the southern Urals",
+    "description": "Brake light types describe how the Google blur covers the brake light of the Google car. They only exist with a long antenna. B-type: the brake light is briefly exposed to the left of the antenna. A B-type long antenna whose brake light is B-type rather than A-type points to the rare B-antenna coverage around the southern Urals, which is limited to cities: Ufa, Blagoveshchensk and Oktyabrsky in Bashkortostan, Almetyevsk and Bugulma in Tatarstan, and Buzuluk, Orenburg and Orsk in Orenburg Oblast. The main B-antenna clusters (Yaroslavl–Ivanovo–Vladimir, southern Siberia) are A-type. Brake light types are not 100% reliable – the light is sometimes fully hidden or fully exposed, and a frame can occasionally show another type – so confirm with the antenna, smudges or other clues.",
+    "category": "car",
+    "source_url": "https://docs.google.com/document/d/1ti2ymBTk_pqo5mPSXZnROxm30pLPWfM8Xm3NmojQxqg/edit",
+    "extracted_at": "2026-12-08T08:48:31.734073+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-7ea5.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-92f8",
+    "country": "RU",
+    "tier": "manual",
+    "title": "B-type antenna with C-type brake light – Vyborg, Cherepovets and Vologda",
+    "description": "Brake light types describe how the Google blur covers the brake light of the Google car. They only exist with a long antenna. C-type: the brake light is exposed on both sides of the antenna (sometimes unevenly). A B-type long antenna whose brake light is C-type points to three cities: Vyborg in Leningrad Oblast, and Cherepovets and Vologda in Vologda Oblast. The main B-antenna clusters (Yaroslavl–Ivanovo–Vladimir, southern Siberia) are A-type, and the B-antenna cities of the southern Urals are B-type. Brake light types are not 100% reliable – the light is sometimes fully hidden or fully exposed, and a frame can occasionally show another type – so confirm with the antenna, smudges or other clues.",
+    "category": "car",
+    "source_url": "https://docs.google.com/document/d/1ti2ymBTk_pqo5mPSXZnROxm30pLPWfM8Xm3NmojQxqg/edit",
+    "extracted_at": "2026-12-08T08:48:31.734073+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-92f8.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-8942",
+    "country": "RU",
+    "tier": "manual",
+    "title": "CA antenna with A-type brake light – Chuvashia, Ulyanovsk Oblast and the Kostroma road",
+    "description": "Brake light types describe how the Google blur covers the brake light of the Google car. They only exist with a long antenna. A-type: the brake light is briefly exposed to the right of the antenna. The 2015 CA-antenna coverage of Chuvashia and Ulyanovsk Oblast, and of the road north of Kostroma, commonly has an A-type brake light. On the author’s map the coverage also spills into southern Mari El and the edges of Tatarstan, Samara, Penza and Saratov oblasts. This coverage is not hard to identify without the brake light, which serves as confirmation. Brake light types are not 100% reliable – the light is sometimes fully hidden or fully exposed, and a frame can occasionally show another type – so confirm with the antenna, smudges or other clues.",
+    "category": "car",
+    "source_url": "https://docs.google.com/document/d/1ti2ymBTk_pqo5mPSXZnROxm30pLPWfM8Xm3NmojQxqg/edit",
+    "extracted_at": "2026-12-08T08:48:31.734073+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-8942.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-8841",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Murmansk: black concrete blocks under traffic signs",
+    "description": "Murmansk systematically sets its traffic signs on plain black concrete blocks. Other cities use such blocks only rarely, and then usually paint them with black and white stripes, which Murmansk does not. The bin visible in the picture is also unique to Murmansk.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-8841.webp",
+    "maps_url": "https://maps.app.goo.gl/5mG6hRMP91191wTT6",
+    "maps_latlon": [
+      68.965154,
+      33.0734412
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-aca0",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Murmansk: black and gold fence",
+    "description": "Murmansk uses a unique black fence with gold details. Unlike the fence metas of most other cities, it reliably occurs in every part of the city.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-aca0.webp",
+    "maps_url": "https://maps.app.goo.gl/paNdebHRJZRRC6Vj9",
+    "maps_latlon": [
+      68.9605798,
+      33.0719442
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-480d",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Murmansk: hilly city with natural rock outcrops",
+    "description": "Murmansk is one of the few visibly hilly cities in Russia. What sets it apart from the other hilly cities is the naturally occurring rock outcrops inside the city itself.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-480d.webp",
+    "maps_url": "https://maps.app.goo.gl/f3cxEAY2j4Pyy2Hr8",
+    "maps_latlon": [
+      68.9650105,
+      33.104012
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-09ec",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Arkhangelsk: mesh-wrapped pole bases with a metal number plate",
+    "description": "Arkhangelsk wraps the bottom of its poles in wire mesh and adds a metal number plate on top. Neither wire mesh nor number plates are unique to the city, but the two together are what identify Arkhangelsk.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-09ec.webp",
+    "maps_url": "https://maps.app.goo.gl/YVxyjVTyqiY6X6829",
+    "maps_latlon": [
+      64.5782352,
+      40.5152348
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d5f7",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Syktyvkar: bright orange bins at every crossing",
+    "description": "Small coloured metal bins at intersections are common in many Russian cities, but in Syktyvkar they are bright orange and excessively regular: one stands at the foot of almost every pedestrian crossing sign.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-d5f7.webp",
+    "maps_url": "https://maps.app.goo.gl/7nTiC4x429RoLWkA9",
+    "maps_latlon": [
+      61.6680331,
+      50.8413098
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-5da5",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Syktyvkar: wooden pyramid bollards",
+    "description": "These wooden pyramid-shaped bollards are unique to Syktyvkar.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-5da5.webp",
+    "maps_url": "https://maps.app.goo.gl/hRhRLhuz25rZ9HvT9",
+    "maps_latlon": [
+      61.669828,
+      50.8406053
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e3f7",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Ukhta: Russian–Komi street signs on a white background",
+    "description": "Ukhta, the second largest city of the Komi Republic, has bilingual Russian–Komi street signs on a white background, which tells it apart from Syktyvkar. These signs are used very consistently in Ukhta and the surrounding towns.",
+    "category": "culture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-e3f7.webp",
+    "maps_url": "https://maps.app.goo.gl/R35DTUxaSbX75CRH8",
+    "maps_latlon": [
+      63.5698361,
+      53.6518235
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1c8e",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Usinsk: СПЕЦНЕФТЕТРАНС buses",
+    "description": "Usinsk is an oil town in the far north of the Komi Republic, laid out on a north–south grid. Its buses always carry the name ‘СПЕЦНЕФТЕТРАНС’ and a ‘СНТ’ logo drawn as an oil well.",
+    "category": "autre",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-1c8e.webp",
+    "maps_url": "https://maps.app.goo.gl/sQ67QpTGRCSVSAPQ8",
+    "maps_latlon": [
+      65.9946474,
+      57.5646623
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-dd17",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Usinsk: black and white striped poles at intersections",
+    "description": "In Usinsk (northern Komi Republic) the poles at intersections are painted with black and white stripes. The whole town is on a north–south grid.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-dd17.webp",
+    "maps_url": "https://maps.app.goo.gl/oWeKsaquoHrKY1RV8",
+    "maps_latlon": [
+      65.9943795,
+      57.5646568
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-f586",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Vologda: black and white fences",
+    "description": "Vologda likes to paint its roadside fences black and white. The design of the fence itself may vary.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-f586.webp",
+    "maps_url": "https://maps.app.goo.gl/keRcdi6t5eWHRkmM6",
+    "maps_latlon": [
+      59.2138835,
+      39.8888585
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-ff93",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Vologda: abundant, well-kept wooden buildings",
+    "description": "Vologda has some of the best preserved architecture of any Russian city. North-western cities generally have lower buildings, more stone and wood, and softer colours when painted; an abundance of wooden buildings, and of wooden buildings in good condition, points to Vologda specifically.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-ff93.webp",
+    "maps_url": "https://maps.app.goo.gl/JxkENQzdtyAGZyYk8",
+    "maps_latlon": [
+      59.220672,
+      39.8912499
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4d2e",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Saint Petersburg: red city seal on buses",
+    "description": "Saint Petersburg buses come in different colours and designs, but they consistently carry the red seal of the city just below the driver’s window. Buses of the specific turquoise colour shown are unique to Saint Petersburg.",
+    "category": "autre",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4d2e.webp",
+    "maps_url": "https://maps.app.goo.gl/YoH6S9t66A4Eh8Eb9",
+    "maps_latlon": [
+      59.9312526,
+      30.359912
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2af6",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Leningrad Oblast: standardised street signs with crest and white band",
+    "description": "Many towns of Leningrad Oblast share one standardised style of street sign: the town’s crest in the top left, a Russian flag or the Leningrad seal in the top right, and a white band at the bottom that sometimes carries the town’s name. Examples are found in Gatchina, Kingisepp, Slantsy, Luga, Murino and Tikhvin, among others.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-2af6.webp",
+    "maps_url": "https://maps.app.goo.gl/N4rNTt4mnKJvz7WL9",
+    "maps_latlon": [
+      59.5661481,
+      30.1236743
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-c6c0",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Sosnovy Bor: ornamental boulders",
+    "description": "Sosnovy Bor (Leningrad Oblast) is obsessed with ornamental boulders. They are found even inside the ‘mikrorayons’ – the mini-districts enclosed by tower blocks, where infrastructure clues are otherwise rare – which makes the meta especially useful.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-c6c0.webp",
+    "maps_url": "https://maps.app.goo.gl/vk43FrupwDcByNm59",
+    "maps_latlon": [
+      59.9035954,
+      29.0939833
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-ab2b",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Vyborg: Scandinavian old town",
+    "description": "Vyborg was founded and controlled by Sweden for most of its history and was part of Finland between the wars. Its historical architecture is reminiscent of Stockholm or Helsinki, with neat cobblestone streets and narrow streets, both very rare in Russia.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-ab2b.webp",
+    "maps_url": "https://maps.app.goo.gl/AfwXtdBV2zyjfwvx7",
+    "maps_latlon": [
+      60.7070336,
+      28.7436548
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d9e2",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Veliky Novgorod: white outline on street signs",
+    "description": "Street signs in Veliky Novgorod have a unique white outline.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-d9e2.webp",
+    "maps_url": "https://maps.app.goo.gl/5kHF2ZTNeDeFmJiV6",
+    "maps_latlon": [
+      58.547115,
+      31.2310987
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4f9f",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Pskov: thin blue outline on pedestrian crossing signs",
+    "description": "Pedestrian crossing signs in Pskov have a unique thin blue outline around the yellow border (standard signs only have the inner white or grey outline). The sign is found in some other towns of Pskov Oblast too. Use with care: this border can rarely be found elsewhere.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4f9f.webp",
+    "maps_url": "https://maps.app.goo.gl/HowYHBL7sMJEBt8p8",
+    "maps_latlon": [
+      57.816533,
+      28.3168543
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4c6a",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Bryansk: light blue pole markings with a white band",
+    "description": "Light blue paint at the bottom of poles with a white band above the blue is unique to Bryansk (the only exception is Arzamas), although it is only found in a small part of the city. The same colour scheme appears on some kerbs in the mikrorayons, which is not very common either.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4c6a.webp",
+    "maps_url": "https://maps.app.goo.gl/sdSQbokPNkEXA12d9",
+    "maps_latlon": [
+      53.2524985,
+      34.3497399
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-70b4",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Yaroslavl: red fences",
+    "description": "Yaroslavl uses these unique red fences in abundance.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-70b4.webp",
+    "maps_url": "https://maps.app.goo.gl/QuizEEJdBcNPybgR7",
+    "maps_latlon": [
+      57.6253746,
+      39.8811464
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-ea30",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Ryazan: red and yellow tower blocks",
+    "description": "Tower blocks in Ryazan follow a consistent red and yellow colour scheme, possibly a nod to the flag of Ryazan Oblast. These colours are not unique, but nowhere else are they used as frequently.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-ea30.webp",
+    "maps_url": "https://maps.app.goo.gl/CLeqEEoADbeT6L8Q6",
+    "maps_latlon": [
+      54.6357182,
+      39.6760378
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-9b74",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Ivanovo: small triangular flags above the main streets",
+    "description": "Ivanovo has lots of small triangular flags hanging from wires above most of its main streets. They look temporary but are present in every round of coverage of the city.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-9b74.webp",
+    "maps_url": "https://maps.app.goo.gl/G5vW7WF6TFUpUhFu6",
+    "maps_latlon": [
+      57.0133618,
+      40.9707419
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1030",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Golden Ring cities: walled monasteries and medieval fortifications",
+    "description": "The Golden Ring is a tourist route north-east of Moscow linking cities of the ancient Rus’: Sergiev Posad, Pereslavl-Zalessky, Rostov, Yaroslavl, Kostroma, Suzdal and Vladimir. They usually house a lavra – a cluster of monasteries inside a city fortification, often on a small hill. Medieval walls, particularly ornate churches or grand city gates suggest a Golden Ring city; these cities are also cleaner than average, with the low, soft-coloured buildings typical of the north.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-1030.webp",
+    "maps_url": "https://maps.app.goo.gl/C7SmHKU1TsEPzHFu7",
+    "maps_latlon": [
+      56.3130289,
+      38.1280516
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-a05e",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kovrov: black and white striped pole bottoms",
+    "description": "Kovrov (Vladimir Oblast) marks the bottom of its poles with black and white stripes. The same paint is found in Syzran and Rossosh, but on different-looking poles.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-a05e.webp",
+    "maps_url": "https://maps.app.goo.gl/Enhs2AAwNkD1ZCoX7",
+    "maps_latlon": [
+      56.3853938,
+      41.3166004
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-51d3",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Moscow: blue buses with a squiggly pattern",
+    "description": "Moscow city buses are blue and carry a distinct squiggly pattern along the top. The same squiggle is found on Moscow bus stops and on Moscow trams, which are the only modern, slick trams in Russia.",
+    "category": "autre",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-51d3.webp",
+    "maps_url": "https://maps.app.goo.gl/DmF5WsHyBQqQd95RA",
+    "maps_latlon": [
+      55.8925643,
+      37.3859443
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-5d47",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Moscow: clean, colourful and green mikrorayons",
+    "description": "Outside Moscow, the mikrorayons (residential districts enclosed by tower blocks) are virtually always grey and run-down, even where the main streets look nice. In Moscow they are consistently cleaner, more colourful, well-vegetated and more affluent. Moscow also has by far the most mikrorayon coverage.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-5d47.webp",
+    "maps_url": "https://maps.app.goo.gl/X8SYRLQ9ShNcrEVS9",
+    "maps_latlon": [
+      55.7814473,
+      37.5162886
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-824a",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Moscow: yellow and green kerbs in the mikrorayons",
+    "description": "The mikrorayons of Moscow and its suburbs frequently use yellow and green striped kerbs and fences, while kerbs on the main streets stay black and white. The same kerbs are extremely common in Nizhny Novgorod and occur less often in a few other cities. Never trust a kerb colour found outside a business: petrol stations and shops like to paint the kerbs in their own colours.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-824a.webp",
+    "maps_url": "https://maps.app.goo.gl/Afzptt6cfYPHfSdEA",
+    "maps_latlon": [
+      55.8723726,
+      37.5588223
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-7d1b",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Moscow Oblast: standardised МОСТРАНСАВТО buses",
+    "description": "Buses throughout Moscow Oblast have one standardised design and always carry the operator’s name, Мострансавто, written on the side.",
+    "category": "autre",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-7d1b.webp",
+    "maps_url": "https://maps.app.goo.gl/hE5DiQ7hED8WhFis7",
+    "maps_latlon": [
+      55.0942464,
+      38.7680862
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-da06",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Dubna: faded pink and white pole paint",
+    "description": "A faded pink and white paint is found on poles throughout Dubna (Moscow Oblast).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-da06.webp",
+    "maps_url": "https://maps.app.goo.gl/5qQiZjGSm5utLEaX7",
+    "maps_latlon": [
+      56.74375,
+      37.170586
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-562a",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kursk: fences with a shield design",
+    "description": "Kursk uses unique fences with a ‘shield’ motif, possibly a reference to the Battle of Kursk.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-562a.webp",
+    "maps_url": "https://maps.app.goo.gl/9vCTGQmAFynoJ8Ct7",
+    "maps_latlon": [
+      51.7416413,
+      36.1960664
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-9ded",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Belgorod: blue buses with ‘ETK’ along the top",
+    "description": "Blue buses with ‘ETK’ written repeatedly along the top operate in Belgorod.",
+    "category": "autre",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-9ded.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-e0e8",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Stary Oskol: orange salt bins",
+    "description": "Orange salt bins like these are commonly seen in Stary Oskol (Belgorod Oblast).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-e0e8.webp",
+    "maps_url": "https://maps.app.goo.gl/jEybhrvHxSNzYm6F9",
+    "maps_latlon": [
+      51.3123214,
+      37.8658854
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-a5d6",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Oryol: plain fence design unique to the city",
+    "description": "This fairly unassuming fence design is unique to Oryol and is found commonly throughout the city.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-a5d6.webp",
+    "maps_url": "https://maps.app.goo.gl/RRV5wgbzCiBcwJEa7",
+    "maps_latlon": [
+      52.9732939,
+      36.0599996
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4e6c",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kaluga: white numbers on blue, grey pole bottoms",
+    "description": "Kaluga marks its poles with white numbers on a blue background, and paints the bottom of the pole grey. Chita uses a similar plate, but with a larger blue section, and Chita is hilly.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4e6c.webp",
+    "maps_url": "https://maps.app.goo.gl/S2eMoVmH5HToDqJZ7",
+    "maps_latlon": [
+      54.5327123,
+      36.2717113
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-ca2b",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kaluga: unique fence design",
+    "description": "Kaluga has its own fence design, shown here.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-ca2b.webp",
+    "maps_url": "https://maps.app.goo.gl/Q7LkxfjtN7NYRGNq6",
+    "maps_latlon": [
+      54.5302566,
+      36.2693064
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-6dd0",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Tula: coat of arms on fences, buses and bus stops",
+    "description": "Tula plasters its recognisable six-pronged coat of arms in more places than any other city: on buses, bus stops and trams, and most uniquely on fences.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-6dd0.webp",
+    "maps_url": "https://maps.app.goo.gl/DMWy2NV6BXfx59rk9",
+    "maps_latlon": [
+      54.1964679,
+      37.6067379
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-ddc4",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Rostov-on-Don: city crest with ‘MTK’ on buses",
+    "description": "Most buses in Rostov-on-Don carry a logo made of the city crest with a stylised ‘MTK’ under it, placed below the driver’s window as usual. Up close, ‘Ростов-на-Дону’ is written underneath.",
+    "category": "autre",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-ddc4.webp",
+    "maps_url": "https://maps.app.goo.gl/LESqviEn6dTYiVNz8",
+    "maps_latlon": [
+      47.2110334,
+      39.6729429
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-5670",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Rostov-on-Don: street signs with a separate house number",
+    "description": "Rostov-on-Don sometimes uses these unique street signs. The font is similar to the one on Moscow signs, but the shape and the placement of the number differ, and the Rostov signs carry an English translation.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-5670.webp",
+    "maps_url": "https://maps.app.goo.gl/LjnodJHTCvjDPaWW6",
+    "maps_latlon": [
+      47.2327761,
+      39.7051707
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-a9ac",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Shakhty and Novoshakhtinsk: terrikons (mine dumps)",
+    "description": "Shakhty is a coal-mining town near the Ukrainian border, opposite the Donbas. ‘Terrikons’ – man-made heaps of mine waste – are visible from several parts of the city. They are often red, but many are covered in snow or trees. They can also be seen in nearby Novoshakhtinsk.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-a9ac.webp",
+    "maps_url": "https://maps.app.goo.gl/d7u32jA19ze28Z9C6",
+    "maps_latlon": [
+      47.6961269,
+      40.1444894
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2c1e",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Novorossiysk: quarried mountain range above the city",
+    "description": "Novorossiysk on the Black Sea coast lies below a north-west to south-east mountain range in which many quarries have been dug; they are clearly visible from the city.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-2c1e.webp",
+    "maps_url": "https://maps.app.goo.gl/tyZdcJphhRhYLHH2A",
+    "maps_latlon": [
+      44.727044,
+      37.7495072
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-636c",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Krasnodar: bollards with two yellow stripes",
+    "description": "Krasnodar can be recognised by these unique bollards with two yellow stripes.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-636c.webp",
+    "maps_url": "https://maps.app.goo.gl/kZEgJo3oJcBW9fZE9",
+    "maps_latlon": [
+      45.0446713,
+      38.957391
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-dd45",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Krasnodar: yellow bins",
+    "description": "These unique yellow bins are relatively common in Krasnodar.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-dd45.webp",
+    "maps_url": "https://maps.app.goo.gl/2stRxS5igA2PhTYU9",
+    "maps_latlon": [
+      45.0178194,
+      38.9591006
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d99d",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Krasnodar: cobbled tram tracks",
+    "description": "Tram tracks in Krasnodar are often laid in a very pebbly, cobbled surface.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-d99d.webp",
+    "maps_url": "https://maps.app.goo.gl/Xre5o4JrjqMqmGiy9",
+    "maps_latlon": [
+      45.0311226,
+      38.9918231
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-ff5e",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Krasnodar Krai: street signs with a ‘Кровельный Центр’ advert",
+    "description": "Across Krasnodar Krai, street signs can carry an extra section with an advert for the roofing company ‘Кровельный Центр’, recognisable by its little roof logo. The name of the town is printed at the bottom of the sign. The company also claims to be active in Stavropol Krai and Adygea, but no such signs have been found there.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-ff5e.webp",
+    "maps_url": "https://maps.app.goo.gl/kXfGCqUKP5nN7hAEA",
+    "maps_latlon": [
+      46.7129073,
+      38.2743483
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-734b",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Maykop: fences with a three-arrow design",
+    "description": "Maykop (Adygea) has a unique and consistent fence design, most likely inspired by the three arrows of the Circassian flag.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-734b.webp",
+    "maps_url": "https://maps.app.goo.gl/oNP1x6hiEq1ZAvcx5",
+    "maps_latlon": [
+      44.6075993,
+      40.1188459
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-db36",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Maykop: unique sign fixture",
+    "description": "In Maykop (Adygea), signs are sometimes attached to their post with this unique fixture. It can also be found in Beslan (North Ossetia).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-db36.webp",
+    "maps_url": "https://maps.app.goo.gl/DFWMLowouHM49nay9",
+    "maps_latlon": [
+      44.6082027,
+      40.1190443
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e7ed",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Stavropol: dark brown bus stops with ornate script",
+    "description": "Bus stops in Stavropol are dark brown, with the name of the stop printed in a very fancy script beside the city crest on the front.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-e7ed.webp",
+    "maps_url": "https://maps.app.goo.gl/btrVS7vdGhPKx4tPA",
+    "maps_latlon": [
+      45.0376806,
+      41.9713183
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1eca",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Stavropol: mistletoe in the trees",
+    "description": "Stavropol has a mistletoe problem, very visible on Street View because most of the city’s coverage was taken in winter, when the trees are bare. Mistletoe is not unique to Stavropol, but within Russia it seems to exist only in the south.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-1eca.webp",
+    "maps_url": "https://maps.app.goo.gl/qBfmsBbYQikSvBk27",
+    "maps_latlon": [
+      45.0420618,
+      41.9913972
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-51aa",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Nalchik: yellow poles and yellow pedestrian lights",
+    "description": "Nalchik (Kabardino-Balkaria) uses yellow poles for pedestrian signs and traffic lights. The yellow poles become rare outside the centre, but the casing of the pedestrian lights stays yellow throughout the city.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-51aa.webp",
+    "maps_url": "https://maps.app.goo.gl/RCSYuPV8XEXyGZj39",
+    "maps_latlon": [
+      43.4826138,
+      43.6093777
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-a5d0",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Nalchik: hills to the south-west, snowy peaks behind",
+    "description": "Nalchik usually has large hills visible to the south-west. Less often, but more uniquely, snowy mountains are visible behind those hills.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-a5d0.webp",
+    "maps_url": "https://maps.app.goo.gl/AUUTazMH9jnEJTeT9",
+    "maps_latlon": [
+      43.4909708,
+      43.5966166
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4904",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Vladikavkaz: brown and gold signs in Ossetian",
+    "description": "Unique brown and gold signs with Ossetian writing can be found in Vladikavkaz, reliably on its bus stops. The letter ‘Æ’ is the best way to identify Ossetian, a language that hardly shows up anywhere else than on these signs.",
+    "category": "culture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4904.webp",
+    "maps_url": "https://maps.app.goo.gl/j1pPeRgbg1Kc1VuLA",
+    "maps_latlon": [
+      43.0196706,
+      44.658627
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-17d8",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Vladikavkaz: rocky high mountains visible from the city",
+    "description": "Vladikavkaz is, with Nalchik, the only city lying at the foot of the Greater Caucasus itself rather than by its foothills. In clear coverage – a minority, unfortunately – large rocky mountains are visible from the city.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-17d8.webp",
+    "maps_url": "https://maps.app.goo.gl/hdqTYNGWzbF534h96",
+    "maps_latlon": [
+      43.0066493,
+      44.6755555
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4f29",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Ingushetia: small hanging street signs",
+    "description": "Ingushetia has very little coverage: the car entered only four towns and covered two in any detail. Instead of ordinary street signs it uses these small signs hanging from a post. If the sign has a pattern on it, you are in Nazran specifically.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4f29.webp",
+    "maps_url": "https://maps.app.goo.gl/YvoYQgqF6B8byNei8",
+    "maps_latlon": [
+      43.2168746,
+      44.7452414
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3416",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Ingushetia: poles in the colours of the Ingush flag",
+    "description": "Poles painted green-white-green, the colours of the Ingush flag, are fairly common in Ingushetia. They are usually accompanied by a pole in the Russian colours; both tend to be quite faded.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-3416.webp",
+    "maps_url": "https://maps.app.goo.gl/9ngzwmmwhBFqVsETA",
+    "maps_latlon": [
+      43.2164877,
+      44.6771533
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-6c17",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Chechnya: portraits of the Kadyrovs",
+    "description": "Chechnya is run as a ‘state within a state’ by Ramzan Kadyrov. Portraits of him and of his late father Akhmat are seen very frequently across the republic, so their faces are worth knowing.",
+    "category": "culture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-6c17.webp",
+    "maps_url": "https://maps.app.goo.gl/2BBm7rYx3Tfm4vYy9",
+    "maps_latlon": [
+      43.3208656,
+      45.6957417
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-a6ff",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Chechnya: Vainakh Telecom",
+    "description": "Chechnya has its own mobile network operator, ‘Vainakh Telecom’ (Вайнах Телеком). ‘Vainakh’ is a common word for the Chechen people.",
+    "category": "culture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-a6ff.webp",
+    "maps_url": "https://maps.app.goo.gl/VdMQ5BeBbSshojYK7",
+    "maps_latlon": [
+      43.3221369,
+      45.6948712
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-b196",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Chechnya: roadside signs in Chechen",
+    "description": "Throughout Chechnya, roadside signs carry Islamic or occasionally pro-Kadyrov statements written in Chechen. The character to look for is the palochka ‘І’ (sometimes written ‘1’), which stands out as a capital-height stroke inside lower-case text, as in ‘йогІур’.",
+    "category": "culture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-b196.webp",
+    "maps_url": "https://maps.app.goo.gl/WWsQsZCAANW3dM6H7",
+    "maps_latlon": [
+      43.2778098,
+      45.7089089
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3c26",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Chechnya: clean brick houses and three-spired roofs",
+    "description": "Chechen architecture is very consistent. Houses are low, most often made of clean bricks, often bright orange, under a simple hip roof. Fancier roofs often end in three small decorated spires. Soviet apartment blocks are rare.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-3c26.webp",
+    "maps_url": "https://maps.app.goo.gl/gSXH7Qe3XGUuDYFaA",
+    "maps_latlon": [
+      43.142288,
+      45.9108008
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3994",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Chechnya and western Dagestan: village names in ‘-yurt’",
+    "description": "Settlement names containing the word ‘yurt’ (юрт) are very common and almost exclusive to Chechnya and western Dagestan.",
+    "category": "culture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-3994.webp",
+    "maps_url": "https://maps.app.goo.gl/VAs9tgByHJmszoJ18",
+    "maps_latlon": [
+      43.2479486,
+      45.9802292
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-dc16",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Grozny: giant mosque and a cluster of glass towers",
+    "description": "Grozny has a unique skyline: a giant Turkish-style mosque with a cluster of hypermodern, Dubai-like towers next to it, in a city that otherwise has very few tall buildings.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-dc16.webp",
+    "maps_url": "https://maps.app.goo.gl/gD8AQAsLcWNRoKAN9",
+    "maps_latlon": [
+      43.3193232,
+      45.6908189
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-001f",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Grozny: long flat ridge to the north",
+    "description": "Grozny has a long flat ridge to its north. Do not let it deceive you: the higher ground is not only to the south, since several small ridges run parallel to the Caucasus on its northern side.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-001f.webp",
+    "maps_url": "https://maps.app.goo.gl/mJky6Ji17idrq2Pz5",
+    "maps_latlon": [
+      43.3615119,
+      45.6860106
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-c518",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Grozny: green street signs",
+    "description": "Green street signs can sometimes be seen in Grozny; everywhere else street signs are typically blue or white.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-c518.webp",
+    "maps_url": "https://maps.app.goo.gl/3jcaTn96nw6bLSeD6",
+    "maps_latlon": [
+      43.3240964,
+      45.7121647
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-afc3",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Makhachkala and Derbent: faded red, yellow and white fences",
+    "description": "Makhachkala and Derbent, the two largest cities of Dagestan, both use these unique fences in fading red, yellow and white.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-afc3.webp",
+    "maps_url": "https://maps.app.goo.gl/y1GvXPVmEusFHezF7",
+    "maps_latlon": [
+      42.0665868,
+      48.2878804
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-7dd9",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Dagestan’s Caspian cities: ridge to the west, dry below and green above",
+    "description": "Makhachkala, Derbent and the other cities of the Caspian coast of Dagestan have a ridgeline to the west which, rather uniquely, looks dry on its lower slopes and vegetated higher up. In Izberbash the ridge is lower and drier.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-7dd9.webp",
+    "maps_url": "https://maps.app.goo.gl/vziT4r4hEVUA5a8W7",
+    "maps_latlon": [
+      42.970921,
+      47.5072113
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-70b0",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Derbent: yellow and white kerbs on main roads",
+    "description": "Derbent uses yellow and white kerbs everywhere. Many Russian cities have such kerbs in isolated spots, but Derbent is unique in using them on its main roads.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-70b0.webp",
+    "maps_url": "https://maps.app.goo.gl/2L5nCNGrr3BzLNzFA",
+    "maps_latlon": [
+      42.0619491,
+      48.2893452
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-105e",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Izberbash: blue painted signposts",
+    "description": "Izberbash (Dagestan) paints its signposts blue.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-105e.webp",
+    "maps_url": "https://maps.app.goo.gl/SJKr4c86D6u4oZg1A",
+    "maps_latlon": [
+      42.5740407,
+      47.8614362
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-150c",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Caucasian Mineral Waters: classical spa-town architecture among hills",
+    "description": "The Caucasian Mineral Waters are a group of resort towns in southern Stavropol Krai built around springs: Pyatigorsk, Kislovodsk, Essentuki and Zheleznovodsk. Parts of them have a distinct hill-resort feel, with baroque and classical architecture set, uniquely, in hilly terrain. Kislovodsk is where this is most obvious and where the terrain is hilliest.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-150c.webp",
+    "maps_url": "https://maps.app.goo.gl/2Y91nyEJ5ygiZa3p9",
+    "maps_latlon": [
+      43.8982288,
+      42.7161676
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4161",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Caucasian Mineral Waters: isolated conical hills",
+    "description": "From every spa town of the Caucasian Mineral Waters except Kislovodsk – Pyatigorsk, Essentuki, Zheleznovodsk – and from Mineralnye Vody, highly distinctive conical hills are visible, often with snow on them.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4161.webp",
+    "maps_url": "https://maps.app.goo.gl/vFhMTkGnCgeumvDr9",
+    "maps_latlon": [
+      44.1930844,
+      43.131061
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-79db",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Budyonnovsk: unique fence design",
+    "description": "This fence design is unique to Budyonnovsk (Stavropol Krai).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-79db.webp",
+    "maps_url": "https://maps.app.goo.gl/CMMaACEANWDjxVBu8",
+    "maps_latlon": [
+      44.8029459,
+      44.1576657
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e0c3",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Armavir: blue and red pole paint",
+    "description": "Armavir (Krasnodar Krai) paints the bottom of its poles blue and red. The only other place with this paint is Serdobsk in Penza Oblast.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-e0c3.webp",
+    "maps_url": "https://maps.app.goo.gl/jbqxGKfx7QSSTx5b8",
+    "maps_latlon": [
+      44.9794231,
+      41.158917
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2003",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Elista: Kalmyk and Buddhist decor",
+    "description": "Elista is the capital of Kalmykia, a Mongolic and Buddhist republic in Europe, and the decor of the city shows it: Kalmyk and Buddhist symbols and patterns everywhere, ‘hat’ roofs, Buddhist temples, pagodas and a unique golden lamppost. Other Mongolic cities such as Ulan-Ude have nowhere near as much of this.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-2003.webp",
+    "maps_url": "https://maps.app.goo.gl/7bSk3JiobXNjPHnW7",
+    "maps_latlon": [
+      46.3105986,
+      44.2994473
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1b18",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Astrakhan: ‘Big Astrakhan Guy’ pedestrian sign",
+    "description": "Astrakhan’s pedestrian crossing signs show an unusually large walking figure, nicknamed the ‘Big Astrakhan Guy’. It can very rarely be found in other cities of the south-east.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-1b18.webp",
+    "maps_url": "https://maps.app.goo.gl/cKhap9mjx6fHR4uG8",
+    "maps_latlon": [
+      46.3464763,
+      48.0529773
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-5b04",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Volgograd: pedestrian crossing signs mounted very high",
+    "description": "Unusually tall pedestrian crossing signs are often found in Volgograd. Tall poles are not that rare elsewhere; what is unique here is that the sign itself is placed very high up.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-5b04.webp",
+    "maps_url": "https://maps.app.goo.gl/Jt2ynexQsp4VWeiY6",
+    "maps_latlon": [
+      48.6988895,
+      44.500686
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-7249",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Saratov: neo-Gothic architecture on hilly streets",
+    "description": "Saratov was one of the biggest cities of Russia in the 1800s and home to a large Volga German community. Having had its heyday before the Soviet era, it keeps a relatively distinct neo-Gothic architecture. The city is also slightly hilly: you often drive up or downhill even on main roads.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-7249.webp",
+    "maps_url": "https://maps.app.goo.gl/KnqmeyXd15a7jPAX8",
+    "maps_latlon": [
+      51.5345015,
+      46.0319822
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-8695",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Penza and Kuznetsk: green pole bottoms with a four-digit code",
+    "description": "Penza and the nearby city of Kuznetsk paint the bottom of their poles green, sometimes with a four-digit code on top. A few smaller cities also use green paint, but without a number (Michurinsk, Mtsensk, Cheremkhovo).",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-8695.webp",
+    "maps_url": "https://maps.app.goo.gl/ae1piGsXw2RrvBG56",
+    "maps_latlon": [
+      53.1919486,
+      45.0185815
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-b05a",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Ulyanovsk: red and black kerbs",
+    "description": "Red and black kerbs are unique to Ulyanovsk.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-b05a.webp",
+    "maps_url": "https://maps.app.goo.gl/amBmViLQVDcW96kP6",
+    "maps_latlon": [
+      54.3102529,
+      48.393668
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-79fb",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kazan: clean, modern city and the white Kremlin",
+    "description": "Kazan, capital of Tatarstan and one of Russia’s wealthiest cities, is visibly cleaner and more modern than other cities of the region, with taller and more eccentric architecture. The Kazan Kremlin is extremely recognisable: a mosque and a cathedral inside a white, lavra-like wall.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-79fb.webp",
+    "maps_url": "https://maps.app.goo.gl/USaMede1EUWEGGRCA",
+    "maps_latlon": [
+      55.7818713,
+      49.1163208
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4347",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kazan: plain red buses",
+    "description": "Kazan consistently uses plain red buses (older coverage shows many green ones). To be sure it is Kazan, look for the route markers in the colours of the Tatarstan flag on the bus, or for a rare but very distinctive pattern found on a handful of buses.",
+    "category": "autre",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4347.webp",
+    "maps_url": "https://maps.app.goo.gl/heYNJQmwLvkqNqkB6",
+    "maps_latlon": [
+      55.7870706,
+      49.1220392
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-5922",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Naberezhnye Chelny: bold street signs with the city crest",
+    "description": "Naberezhnye Chelny (Tatarstan) uses unique bold street signs carrying the city crest. Unlike in Kazan, the Tatar word for street (урамы) is not abbreviated.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-5922.webp",
+    "maps_url": "https://maps.app.goo.gl/TMgob8u3duAhMYAGA",
+    "maps_latlon": [
+      55.7538487,
+      52.3966458
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-b17e",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Nizhnekamsk: street signs with a red dividing line",
+    "description": "Nizhnekamsk (Tatarstan) uses unique street signs with a red dividing line and red house numbers. The Tatar word for street is not abbreviated.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-b17e.webp",
+    "maps_url": "https://maps.app.goo.gl/CW7taS55cz1agv5U7",
+    "maps_latlon": [
+      55.6567719,
+      51.822126
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-de91",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Zelenodolsk: green bilingual street signs",
+    "description": "Zelenodolsk is the only city with bilingual Tatar–Russian street signs on a green background. A mnemonic: ‘Zelenodolsk’ means something like ‘green valley’.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-de91.webp",
+    "maps_url": "https://maps.app.goo.gl/wsWCqw1dmwu2y36R8",
+    "maps_latlon": [
+      55.851983,
+      48.5188103
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-9f2f",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Almetyevsk: blue-painted cycle lanes",
+    "description": "Almetyevsk (Tatarstan) has unusually good cycling infrastructure, most visible in the blue paint found in many places, particularly at junctions.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-9f2f.webp",
+    "maps_url": "https://maps.app.goo.gl/8hnVBk5jYT5rWJ9YA",
+    "maps_latlon": [
+      54.9097613,
+      52.2998556
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2c56",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kirov: light grey poles with a white four-digit code",
+    "description": "In Kirov the bottom of the poles is painted light grey, with a neatly painted white four-digit code above.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-2c56.webp",
+    "maps_url": "https://maps.app.goo.gl/b1136GEextam2MND8",
+    "maps_latlon": [
+      58.5999544,
+      49.6573003
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1ee7",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kirov: boxy orange bins with a sticker",
+    "description": "Kirov’s bins are boxy and orange, and carry this unique sticker.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-1ee7.webp",
+    "maps_url": "https://maps.app.goo.gl/b1136GEextam2MND8",
+    "maps_latlon": [
+      58.5999544,
+      49.6573003
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-f150",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Saransk and Ruzayevka: unique fence",
+    "description": "Saransk and Ruzayevka (Mordovia) both use this very unique and identifiable fence. To tell them apart, Ruzayevka lacks the red and white striped pole paint commonly found in Saransk.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-f150.webp",
+    "maps_url": "https://maps.app.goo.gl/8iMYCWG55dkhCG5M7",
+    "maps_latlon": [
+      54.0579089,
+      44.9401776
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-faca",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Arzamas: pole paint in many colours, each with a white band",
+    "description": "The infrastructure of Arzamas (Nizhny Novgorod Oblast) is eclectic. Besides the red and white striped pole paint common in the oblast, it has the Bryansk-style light blue paint with a white band, and variants of it in navy blue, green or red, all with the white band.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-faca.webp",
+    "maps_url": "https://maps.app.goo.gl/4UVR4Q6VSTUqZFYf8",
+    "maps_latlon": [
+      55.4058705,
+      43.823472
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4f14",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Arzamas: yellow and green kerbs on main roads",
+    "description": "Arzamas is the only place known to sometimes use the yellow and green ‘mikrorayon’ kerbs on its main roads.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4f14.webp",
+    "maps_url": "https://maps.app.goo.gl/jXQdwm4jgiuDcADa8",
+    "maps_latlon": [
+      55.3890086,
+      43.8133678
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4c6f",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Pavlovo: pole colours alternating at every pole",
+    "description": "Pavlovo (Nizhny Novgorod Oblast) also likes colourful pole paint, but instead of one colour per street as in Arzamas, the colour changes at every pole, mostly between red, green and blue, and there is no white band.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4c6f.webp",
+    "maps_url": "https://maps.app.goo.gl/672MqeJJNpH5yw4f7",
+    "maps_latlon": [
+      55.9664175,
+      43.0673037
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-83e4",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Nizhny Novgorod: yellow and green kerbs in the mikrorayons",
+    "description": "There is little to tell Nizhny Novgorod apart, but after Moscow it is the city that makes the most use of yellow and green kerbs in its mikrorayon districts. If you see these kerbs without the affluent big-city feel of Moscow, Nizhny Novgorod is a good guess.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-83e4.webp",
+    "maps_url": "https://maps.app.goo.gl/ugjhs7x5hpuEjreYA",
+    "maps_latlon": [
+      56.315854,
+      43.9966042
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-959c",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Alatyr: poles painted as the Russian flag",
+    "description": "Every town of Chuvashia except Cheboksary has its own pole paint. In Alatyr the bottom of the poles is painted white, blue and red like the Russian flag.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-959c.webp",
+    "maps_url": "https://maps.app.goo.gl/tHkp3cGZWUvMQW8E7",
+    "maps_latlon": [
+      54.842496,
+      46.5847272
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-0a07",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kanash: Russian-flag poles with an extra long red section",
+    "description": "Every town of Chuvashia except Cheboksary has its own pole paint. In Kanash the poles carry the Russian flag with an extra long red section at the bottom.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-0a07.webp",
+    "maps_url": "https://maps.app.goo.gl/x8qPJerhjnQW3ZnX9",
+    "maps_latlon": [
+      55.5106876,
+      47.4931674
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d909",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Novocheboksarsk: white poles with a dark blue band",
+    "description": "Every town of Chuvashia except Cheboksary has its own pole paint. In Novocheboksarsk the bottom of the poles is white with a dark blue band.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-d909.webp",
+    "maps_url": "https://maps.app.goo.gl/opfrmduHkT2R3BDx6",
+    "maps_latlon": [
+      56.1137056,
+      47.4879235
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-5d1b",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Poretskoye: dark blue poles with a white band",
+    "description": "Every town of Chuvashia except Cheboksary has its own pole paint. In Poretskoye the bottom of the poles is dark blue with a white band.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-5d1b.webp",
+    "maps_url": "https://maps.app.goo.gl/xBMF56QDwiUWNudp6",
+    "maps_latlon": [
+      55.1978409,
+      46.3286639
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-160f",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Shumerlya: red and white poles with a thin top band",
+    "description": "Every town of Chuvashia except Cheboksary has its own pole paint. In Shumerlya the bottom of the poles is red and white with a thin band at the top.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-160f.webp",
+    "maps_url": "https://maps.app.goo.gl/RAtVN2WrBgmCEFW68",
+    "maps_latlon": [
+      55.5079329,
+      46.3828759
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d17c",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Ufa: large street-name signs on main streets",
+    "description": "These large signs are found on some of the main streets of Ufa and are very unique, although not very common.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-d17c.webp",
+    "maps_url": "https://maps.app.goo.gl/D3B42buxxE8rzMev7",
+    "maps_latlon": [
+      54.7327805,
+      55.979373
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-372f",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Ufa: thick bilingual street signs",
+    "description": "Ufa has unique street signs defined by the thickness of the sign itself. Some carry a crest; most are more square, with a khaki green band at the bottom. Not every sign is thick, but all carry both Russian and Bashkir.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-372f.webp",
+    "maps_url": "https://maps.app.goo.gl/PqvE6PTiwTg2UkJc8",
+    "maps_latlon": [
+      54.7354609,
+      55.9808341
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-cef4",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Ufa: small blue bins",
+    "description": "Small blue bins are dotted around Ufa quite frequently. They are not the most noticeable and are probably not completely unique to the city.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-cef4.webp",
+    "maps_url": "https://maps.app.goo.gl/QBvo2PPAv6ZmH3ZaA",
+    "maps_latlon": [
+      54.7327805,
+      55.979373
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-69b3",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Oktyabrsky: street signs with crest and white band",
+    "description": "Street signs in Oktyabrsky (Bashkortostan) carry Bashkir, a crest and a white band like those of Ufa, but lack the thickness and the bold text.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-69b3.webp",
+    "maps_url": "https://maps.app.goo.gl/doRs2WWN2zFhHDeP9",
+    "maps_latlon": [
+      54.4809051,
+      53.4747953
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-44d1",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kumertau: crest street signs on a white background",
+    "description": "Like other Bashkir towns, Kumertau prints its crest on its street signs, but on a white background.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-44d1.webp",
+    "maps_url": "https://maps.app.goo.gl/NSVyw6GsrBPy1aiA9",
+    "maps_latlon": [
+      52.7565549,
+      55.799963
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-a90e",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Salavat: crest street signs without a white stripe",
+    "description": "Salavat (Bashkortostan) also has its crest on its street signs, but lacks the white stripe found in Oktyabrsky.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-a90e.webp",
+    "maps_url": "https://maps.app.goo.gl/wrsrzuW951k3US1cA",
+    "maps_latlon": [
+      53.3691967,
+      55.9361453
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-9974",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Meleuz: distinct red fences",
+    "description": "Meleuz (Bashkortostan) has these very distinct and unique fences.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-9974.webp",
+    "maps_url": "https://maps.app.goo.gl/jvqUS6cY2sye1Wxy8",
+    "maps_latlon": [
+      52.9619844,
+      55.9278582
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e489",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Sterlitamak: blue and turquoise sheeting on every balcony",
+    "description": "Dark blue plastic sheeting is quite common in Bashkortostan and Tatarstan. What makes Sterlitamak unique is that almost every balcony, or the section below the windows, is clad in it, in dark blue and turquoise green – the colours of the Bashkir flag.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-e489.webp",
+    "maps_url": "https://maps.app.goo.gl/WqDgvVXxSEsVwnra9",
+    "maps_latlon": [
+      53.6459671,
+      55.9390694
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1fa1",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Izhevsk: street signs with a green strip",
+    "description": "Izhevsk (Udmurtia) uses these unique street signs with a green strip.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-1fa1.webp",
+    "maps_url": "https://maps.app.goo.gl/Xo5z5skXijtA8y2y9",
+    "maps_latlon": [
+      56.8614296,
+      53.2269127
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-aebd",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Izhevsk: grey pole paint with a white band on top",
+    "description": "Izhevsk uses a unique pole paint: grey with a white band on top.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-aebd.webp",
+    "maps_url": "https://maps.app.goo.gl/6H92Gj86owg3uPRo7",
+    "maps_latlon": [
+      56.855092,
+      53.2541036
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1b60",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Mozhga: black and white pedestrian signs and fences",
+    "description": "Mozhga (Udmurtia) paints both its pedestrian sign posts and its fences black and white.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-1b60.webp",
+    "maps_url": "https://maps.app.goo.gl/tfCTgq8Q14qRR6iW9",
+    "maps_latlon": [
+      56.4456719,
+      52.2351944
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-48fe",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Perm: dark grey poles with a red band on top",
+    "description": "Perm quite often paints its poles in a unique combination of dark grey with a red band on top.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-48fe.webp",
+    "maps_url": "https://maps.app.goo.gl/dwoGJyNH1KiAfBd69",
+    "maps_latlon": [
+      58.0090451,
+      56.2525239
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1d09",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Perm: red and white buses with bears",
+    "description": "Perm buses are very recognisable: almost all are modern, red and white, and carry stylised bears, the symbol of the city. ‘Perm’ is written on them too, but the bears are worth memorising in case the writing is not legible.",
+    "category": "autre",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-1d09.webp",
+    "maps_url": "https://maps.app.goo.gl/NWtPwb6Eq5sE8z4X9",
+    "maps_latlon": [
+      58.0063676,
+      56.2430425
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-a789",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Perm: whole city on a gentle slope",
+    "description": "You never see hills or mountains from Perm, but the whole city lies on a gentle slope, so roads run at a slight angle in most places, even in the centre. That is very unusual for a major Russian city: Yekaterinburg and Novosibirsk have slightly hilly outlying districts, but never a sloping centre.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-a789.webp",
+    "maps_url": "https://maps.app.goo.gl/L65DhuneAuu74fP16",
+    "maps_latlon": [
+      58.0027959,
+      56.1797308
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-c2f0",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Yekaterinburg: two unique street sign styles",
+    "description": "Yekaterinburg has two fairly common styles of street sign of its own. The first has a unique font; the second has a crest and the domain name ‘ekburg.ru’ on a burgundy strip at the bottom.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-c2f0.webp",
+    "maps_url": "https://maps.app.goo.gl/poL4NBbUYtfQU77L8",
+    "maps_latlon": [
+      56.832257,
+      60.629403
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-182a",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Yekaterinburg: partial-mesh traffic light supports",
+    "description": "Yekaterinburg mounts its traffic lights on partial-mesh supports and its pedestrian signs at intersections on split supports. Neither design is completely unique, but they are a good way to tell the city from other big cities.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-182a.webp",
+    "maps_url": "https://maps.app.goo.gl/grZTvVPFLBAFJqY86",
+    "maps_latlon": [
+      56.8340578,
+      60.5825379
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e248",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Yekaterinburg: tourist signs and the three-line city logo",
+    "description": "In the centre of Yekaterinburg you can find tourist signs of a unique design, topped by a black box with ‘ЕКАТЕРИНБУРГ’ split over three lines. The same logo is often seen elsewhere in the city, especially on bus stops.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-e248.webp",
+    "maps_url": "https://maps.app.goo.gl/1j8G8cXdVgGfayeX9",
+    "maps_latlon": [
+      56.8389774,
+      60.6110693
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3d3e",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Yekaterinburg: green buses",
+    "description": "Buses in Russian cities are usually a mess of colours, companies and designs, but in Yekaterinburg they are fairly consistently green.",
+    "category": "autre",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-3d3e.webp",
+    "maps_url": "https://maps.app.goo.gl/1RmAiH6Lsd7kN5sM9",
+    "maps_latlon": [
+      56.9021509,
+      60.6235033
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-0b46",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Yekaterinburg: new tower blocks all over the city",
+    "description": "Yekaterinburg suffers from ‘skyscraper sprawl’: huge numbers of newly built tall buildings all over the city, outskirts included. Large modern towers in an otherwise unremarkable environment may be a sign of Yekaterinburg. Unlike completely flat Moscow, the city lies at the foot of the Urals and is slightly hilly.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-0b46.webp",
+    "maps_url": "https://maps.app.goo.gl/4JcoRDRAKPphBm7MA",
+    "maps_latlon": [
+      56.8597587,
+      60.5498984
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4e87",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kamensk-Uralsky: red fences on yellow posts",
+    "description": "Kamensk-Uralsky, just south-east of Yekaterinburg, uses unique fences made of a red rectangle carried by yellow posts.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4e87.webp",
+    "maps_url": "https://maps.app.goo.gl/S9wmRV8CBLc2g3nk9",
+    "maps_latlon": [
+      56.421646,
+      61.9123063
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-0c50",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Magnitogorsk: Stalin-era planned city on a north–south axis",
+    "description": "Most of modern Magnitogorsk is a planned city built under Stalin. It is laid out along a north–south axis and has brutalist architecture that is harsh even by Russian standards.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-0c50.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-9516",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Orenburg: unusually thin and tall sign poles",
+    "description": "Traffic signs and traffic lights in Orenburg are attached to unusually thin and tall poles.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-9516.webp",
+    "maps_url": "https://maps.app.goo.gl/JiumkKuoGz2N9KvH7",
+    "maps_latlon": [
+      51.764774,
+      55.0967848
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d282",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Bugulma: pedestrian sign figure leaning forward",
+    "description": "The man on the pedestrian crossing signs of Bugulma (Tatarstan) appears to lean forward. Not to be confused with the ‘leaning backwards’ man found in nearby Almetyevsk.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-d282.webp",
+    "maps_url": "https://maps.app.goo.gl/z4X1EoaWrgZpqQxw9",
+    "maps_latlon": [
+      54.5278387,
+      52.7957797
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-f1bb",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Surgut: green fences",
+    "description": "The oil cities of Khanty-Mansi and Yamalo-Nenets are wealthy, modern and well planned, and most have fences, poles, bus stops or bins of their own. Surgut itself uses these unique green fences everywhere.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-f1bb.webp",
+    "maps_url": "https://maps.app.goo.gl/wmAj8v161PE7MGGu9",
+    "maps_latlon": [
+      61.2582841,
+      73.3774555
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3580",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Nefteyugansk: purple fences",
+    "description": "Nefteyugansk uses the same fences as Surgut, but painted purple.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-3580.webp",
+    "maps_url": "https://maps.app.goo.gl/E2ELCrYERTDNSn9u9",
+    "maps_latlon": [
+      61.0961643,
+      72.6323758
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4181",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Khanty-Mansiysk: unique fence design",
+    "description": "Khanty-Mansiysk uses this unique fence design.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4181.webp",
+    "maps_url": "https://maps.app.goo.gl/Hq5WsxMq3Z4AEe3AA",
+    "maps_latlon": [
+      61.0068151,
+      69.03973
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-ed69",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Uray: blue and green bands on poles",
+    "description": "Poles in Uray (Khanty-Mansi) have blue and green bands around them at eye level.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-ed69.webp",
+    "maps_url": "https://maps.app.goo.gl/nnHmCUVCiRRs2zN6A",
+    "maps_latlon": [
+      60.1263056,
+      64.7973548
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e11d",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kogalym: red and yellow pole markings",
+    "description": "Poles in Kogalym (Khanty-Mansi) have unique red and yellow markings and a black number plate.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-e11d.webp",
+    "maps_url": "https://maps.app.goo.gl/Z4WBvN1hyZaTTay28",
+    "maps_latlon": [
+      62.2576963,
+      74.5433139
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-82f0",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Megion: yellow fences, red bins, painted sign poles",
+    "description": "Megion (Khanty-Mansi) has unique yellow fences, red bins and painted pedestrian sign poles.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-82f0.webp",
+    "maps_url": "https://maps.app.goo.gl/r39GB9zfXvnDjimX6",
+    "maps_latlon": [
+      61.0285778,
+      76.1108059
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2910",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Noyabrsk: unique bus stops",
+    "description": "Noyabrsk (Yamalo-Nenets) has a unique and identifiable bus stop design. The bright blue object standing next to it is also unique and appears quite often.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-2910.webp",
+    "maps_url": "https://maps.app.goo.gl/bqfRDJcmtkQUsfz37",
+    "maps_latlon": [
+      63.2061297,
+      75.4367951
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-00f2",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Noyabrsk: black and white pipes in place of kerbs",
+    "description": "Noyabrsk uses gas pipes painted black and white where there would normally be a kerb.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-00f2.webp",
+    "maps_url": "https://maps.app.goo.gl/Du4rmkf7SFZDrUNG8",
+    "maps_latlon": [
+      63.1928897,
+      75.4515945
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-955b",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Novy Urengoy: unique street lamps",
+    "description": "Novy Urengoy (Yamalo-Nenets) has a very unique and identifiable lamp design. The same lamp is found in Vladivostok, which is hilly, greener and much larger.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-955b.webp",
+    "maps_url": "https://maps.app.goo.gl/26Ud6Es1BwC6mFSG8",
+    "maps_latlon": [
+      66.0843827,
+      76.6870084
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1b69",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Novy Urengoy: unique bus stops",
+    "description": "Novy Urengoy has its own bus stop design.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-1b69.webp",
+    "maps_url": "https://maps.app.goo.gl/ebHQWHf8kBFZBKAD7",
+    "maps_latlon": [
+      66.0831036,
+      76.6714076
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-6aaf",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Novy Urengoy: green bins at intersections",
+    "description": "Unique green bins are spammed at the intersections of Novy Urengoy.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-6aaf.webp",
+    "maps_url": "https://maps.app.goo.gl/TokprVD7tKSVQxym7",
+    "maps_latlon": [
+      66.0805099,
+      76.6397849
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-9344",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Salekhard: timers on pedestrian crossing signs",
+    "description": "Salekhard has unique countdown timers attached to the pedestrian crossing signs at most intersections.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-9344.webp",
+    "maps_url": "https://maps.app.goo.gl/c6XzeU3XYyuqcq8o6",
+    "maps_latlon": [
+      66.5311307,
+      66.637534
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d806",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Tyumen: street names on signs at intersections",
+    "description": "In many parts of Tyumen, street names are printed on signs fixed below the priority signs at intersections.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-d806.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-75be",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Novosibirsk: very large house number plaques",
+    "description": "Very large house number plaques can be a decent indicator for Novosibirsk, a city otherwise short of useful clues.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-75be.webp",
+    "maps_url": "https://maps.app.goo.gl/fJAJSDUmH2BjJhWp7",
+    "maps_latlon": [
+      54.9926329,
+      82.8987573
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-dd53",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Novosibirsk: wire mesh around the base of large poles",
+    "description": "Most large poles in Novosibirsk have wire mesh around the base. This is not unique to the city, but it is a fairly reliable way to tell Novosibirsk from Yekaterinburg.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-dd53.webp",
+    "maps_url": "https://maps.app.goo.gl/MFQ7daRUfgJHuepS6",
+    "maps_latlon": [
+      55.0431958,
+      82.9295491
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1e0d",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Barnaul: red numbers painted on poles",
+    "description": "Poles in Barnaul always have a red number painted on them, even in the outskirts.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-1e0d.webp",
+    "maps_url": "https://maps.app.goo.gl/phzoPFirB93f3btu6",
+    "maps_latlon": [
+      53.3332009,
+      83.7931083
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3845",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Prokopyevsk: tree trunks painted pale green or pale red",
+    "description": "Painting tree trunks white is very common in Russia, but in Prokopyevsk (Kemerovo Oblast) they are painted pale green, and sometimes pale red.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-3845.webp",
+    "maps_url": "https://maps.app.goo.gl/xVv7ToriB1umnEZB7",
+    "maps_latlon": [
+      53.8741352,
+      86.6492911
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d0ec",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kuzbass and Khakassia cities: bright orange traffic light poles",
+    "description": "Numerous cities of Kemerovo Oblast and Khakassia, and of the adjacent part of Krasnoyarsk Krai, use eccentrically designed bright orange traffic light poles. The cities that have them use them universally: Kemerovo, Abakan, Leninsk-Kuznetsky, Prokopyevsk, Belovo, Achinsk, Nazarovo, Minusinsk and Anzhero-Sudzhensk. Intersection poles of the same colour but without the design are rarely found in nearby Barnaul and Krasnoyarsk.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-d0ec.webp",
+    "maps_url": "https://maps.app.goo.gl/xdS4mTSgbXyXaLxVA",
+    "maps_latlon": [
+      55.3592126,
+      86.0694578
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-040b",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Strezhevoy: red and white ‘candy cane’ traffic signs",
+    "description": "Strezhevoy is a small city in the detached north-western corner of Tomsk Oblast, reached through Khanty-Mansi. Its traffic sign posts are red and white and bend over at the top like a candy cane, with the sign fixed above or hanging below. The fences are unique too.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-040b.webp",
+    "maps_url": "https://maps.app.goo.gl/zZHzJDoKarvN17qd7",
+    "maps_latlon": [
+      60.7299999,
+      77.6108347
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e28e",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Tobolsk: distinctive street lamps",
+    "description": "Tobolsk, a very historical city of Tyumen Oblast, has several very distinct and unique lamp designs. The first one shown is the most important to remember.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-e28e.webp",
+    "maps_url": "https://maps.app.goo.gl/CYAqBgodB6AWpKrj7",
+    "maps_latlon": [
+      58.2334046,
+      68.2773021
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-b6db",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Tobolsk: low sandy hills at the city’s edges",
+    "description": "Low, sandy hills define many of the edges of Tobolsk. The Tobolsk Kremlin, one of the only kremlins in Siberia, stands on top of one.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-b6db.webp",
+    "maps_url": "https://maps.app.goo.gl/YsPw3e9dT59cCzei6",
+    "maps_latlon": [
+      58.1704347,
+      68.2745277
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e580",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Gorno-Altaysk: hills right above the city centre",
+    "description": "Gorno-Altaysk lies right at the foot of the Altai mountains. A handful of Russian cities are in hilly areas, but here the hills feel uniquely close, even in the city centre.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-e580.webp",
+    "maps_url": "https://maps.app.goo.gl/izH1jLyFrzMWd3Uy9",
+    "maps_latlon": [
+      51.9585994,
+      85.9687727
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-33d8",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Krasnoyarsk: arrow pattern on buses and trams",
+    "description": "Krasnoyarsk buses and trams carry this arrow pattern.",
+    "category": "autre",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-33d8.webp",
+    "maps_url": "https://maps.app.goo.gl/mRB2ygHvr4dk4wwr8",
+    "maps_latlon": [
+      55.9855019,
+      92.8872502
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-8277",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Krasnoyarsk: all-black poles in the centre",
+    "description": "In central Krasnoyarsk, the pedestrian signs and traffic lights at intersections stand on all-black poles with small black supports at the base.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-8277.webp",
+    "maps_url": "https://maps.app.goo.gl/mRB2ygHvr4dk4wwr8",
+    "maps_latlon": [
+      55.9855019,
+      92.8872502
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-0c89",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Krasnoyarsk: tourist signs",
+    "description": "Like several other large Russian cities, Krasnoyarsk has its own tourist signs, found in the city centre.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-0c89.webp",
+    "maps_url": "https://maps.app.goo.gl/kqmDD7UseLc44Xps9",
+    "maps_latlon": [
+      56.0126679,
+      92.8820817
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2ec8",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kyzyl: dry mountain to the north",
+    "description": "Kyzyl, capital of Tuva, is one of the poorest cities in Russia, so there is little of the neo-Mongolian architecture seen in Elista or Ulan-Ude; signs in light blue and yellow, the colours of Tuva, still hint at the Mongolian cultural zone. A positive identifier for Kyzyl is the dry mountain to the north of the city.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-2ec8.webp",
+    "maps_url": "https://maps.app.goo.gl/DUUN2Zo8ayaqC3xt6",
+    "maps_latlon": [
+      51.7237301,
+      94.434428
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-89fa",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Irkutsk: historic wooden and stone buildings in a dense centre",
+    "description": "Irkutsk is Siberia’s most historic city, known for its old wooden and stone buildings – the furthest east such architecture is found. Central Irkutsk also feels very dense for a Siberian city, with narrow streets, many parked cars and busy markets.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-89fa.webp",
+    "maps_url": "https://maps.app.goo.gl/hQLDw4PZKhzmDBfC8",
+    "maps_latlon": [
+      52.2827093,
+      104.2895668
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2ea0",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Irkutsk: tourist waymarkers and green line on the pavements",
+    "description": "Central Irkutsk has unique tourist waymarkers topped by the city seal, and a green line painted on many pavements to mark the main tourist trail.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-2ea0.webp",
+    "maps_url": "https://maps.app.goo.gl/KgSEQiLWqeyFyLJr9",
+    "maps_latlon": [
+      52.2889154,
+      104.30124
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-b817",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Irkutsk: thin blue trams",
+    "description": "Trams in Irkutsk are thin and blue. They often carry the seal of the city, a characteristic tiger holding its prey in its mouth.",
+    "category": "autre",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-b817.webp",
+    "maps_url": "https://maps.app.goo.gl/HSTX8HYEKzTikqtd7",
+    "maps_latlon": [
+      52.2805332,
+      104.2822604
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-bc52",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Ulan-Ude: diamond-pattern fences",
+    "description": "Ulan-Ude has this unique fence pattern, found in many parts of the city.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-bc52.webp",
+    "maps_url": "https://maps.app.goo.gl/siMNc264BNxWwGz98",
+    "maps_latlon": [
+      51.8451976,
+      107.5843911
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-ae64",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Chita: pole number plates",
+    "description": "Poles in Chita very consistently carry a number plate: either a white number in a blue square (similar to Kaluga but with a larger blue section – and Chita is hilly), or three black numbers stacked vertically in a bold font.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-ae64.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-94a3",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Komsomolsk-on-Amur: trees in blossom everywhere",
+    "description": "Komsomolsk-on-Amur is full of blossoming trees. The town only has spring coverage, so they are always in bloom, which helps in the outskirts as well.",
+    "category": "vegetation",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-94a3.webp",
+    "maps_url": "https://maps.app.goo.gl/JrPm57do1FVTNYpo8",
+    "maps_latlon": [
+      50.5505632,
+      137.0089624
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-8ab1",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Khabarovsk: ornate street lamps",
+    "description": "These fancy lamps are a good indicator for Khabarovsk.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-8ab1.webp",
+    "maps_url": "https://maps.app.goo.gl/CFLdn4K9TvwFjD3B6",
+    "maps_latlon": [
+      48.478356,
+      135.0677996
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-6dfb",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Blagoveshchensk: very unique street lamps",
+    "description": "Blagoveshchensk has very unique street lamps; a few variations exist.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-6dfb.webp",
+    "maps_url": "https://maps.app.goo.gl/kEPyE6qRjrjACDzaA",
+    "maps_latlon": [
+      50.268348,
+      127.5394699
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-33ef",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Birobidzhan: blue Blagoveshchensk-style lamps",
+    "description": "Lamps in the style of Blagoveshchensk can occasionally be found in Birobidzhan; what tells them apart is their blue colour.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-33ef.webp",
+    "maps_url": "https://maps.app.goo.gl/zdK3U2ZcwDjdFR2o9",
+    "maps_latlon": [
+      48.7956286,
+      132.9194986
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-dd09",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Ussuriysk: curved mesh traffic light poles",
+    "description": "Intersections in Ussuriysk have traffic lights carried by unique curved mesh poles.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-dd09.webp",
+    "maps_url": "https://maps.app.goo.gl/5cGpx3huBrjMtvpX9",
+    "maps_latlon": [
+      43.8031377,
+      131.942614
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-cd4d",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Vladivostok: doubled poles at pedestrian crossings",
+    "description": "Doubled poles at pedestrian crossings are a good indicator for Vladivostok.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-cd4d.webp",
+    "maps_url": "https://maps.app.goo.gl/KMk2RcQP5ra9rPBc8",
+    "maps_latlon": [
+      43.1289284,
+      131.8927477
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-0c8a",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Vladivostok: street lamps",
+    "description": "These street lamps are a good indicator for Vladivostok (the same design exists in Novy Urengoy, which is flat, much smaller and far less green). The town centre has its own, fancier lamps.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-0c8a.webp",
+    "maps_url": "https://maps.app.goo.gl/pb9ttezTTfdvhgdM9",
+    "maps_latlon": [
+      43.1197344,
+      131.9032855
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-769c",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Yuzhno-Sakhalinsk: ‘small man’ pedestrian sign",
+    "description": "Yuzhno-Sakhalinsk, the largest city on Sakhalin, has the extremely rare ‘small man’ pedestrian crossing sign, otherwise common only in North Ossetia and Ingushetia. Most pedestrian signs in the town are still of the normal type.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-769c.webp",
+    "maps_url": "https://maps.app.goo.gl/bpvsezDFmBePUjSW8",
+    "maps_latlon": [
+      46.9593594,
+      142.7403917
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d613",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Yuzhno-Sakhalinsk: Russian–English street signs",
+    "description": "Yuzhno-Sakhalinsk has bilingual Russian–English street signs, something otherwise only found in and around Moscow and Saint Petersburg.",
+    "category": "culture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-d613.webp",
+    "maps_url": "https://maps.app.goo.gl/gJoR6ChKsMcVqfej9",
+    "maps_latlon": [
+      46.9585941,
+      142.7295521
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-be30",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Yuzhno-Sakhalinsk: green and yellow bins",
+    "description": "This bin design is almost unique to Yuzhno-Sakhalinsk.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-be30.webp",
+    "maps_url": "https://maps.app.goo.gl/kqpxuS4tYitdWULSA",
+    "maps_latlon": [
+      46.9441765,
+      142.750721
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1df3",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Yakutsk: tall buildings on pillars",
+    "description": "Yakutsk is the only large city in Russia built on continuous permafrost, and really the only place with a high density of tall buildings standing on pillars.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-1df3.webp",
+    "maps_url": "https://maps.app.goo.gl/hxP1vix9prycDPVVA",
+    "maps_latlon": [
+      62.037649,
+      129.7240275
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-5ff0",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Yakutsk: dense orange haze in the 2021 coverage",
+    "description": "Yakutsk was covered twice, in 2013 and in 2021. In the 2021 coverage the whole city is wrapped in a dense orange haze; it is the only large city in Russia with such coverage.",
+    "category": "car",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-5ff0.webp",
+    "maps_url": "https://maps.app.goo.gl/3YDs6jxycaqtdMyc8",
+    "maps_latlon": [
+      62.0401913,
+      129.7299311
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-a70b",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Yakutsk: light sandy soil and no tall trees",
+    "description": "The peri-urban parts of Yakutsk can be recognised by light sandy soil everywhere and a lack of tall trees. Mirny is the only other city sharing the Yakutsk metas; apart from size, vegetation tells them apart: roadsides in Yakutsk are bushy or bare, whereas the streets of Mirny are lined with tall trees.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-a70b.webp",
+    "maps_url": "https://maps.app.goo.gl/mRSBfLe5iB6EDHnw9",
+    "maps_latlon": [
+      62.065962,
+      129.7745021
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-8fb4",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kaliningrad Oblast: street lamps topped by a ship",
+    "description": "Street lamps with a ship above them are unique to Kaliningrad Oblast.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-8fb4.webp",
+    "maps_url": "https://maps.app.goo.gl/SsUFnwTQnP3nA6QUA",
+    "maps_latlon": [
+      54.9200903,
+      20.4496427
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-f9b9",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Moscow metro: bold red ‘M’",
+    "description": "Seven Russian cities have a metro, each with its own logo, useful whenever you are outside a station. Moscow: a bold red ‘M’.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-f9b9.webp",
+    "maps_url": "https://maps.app.goo.gl/CYraX8WLbTHXMJCA8",
+    "maps_latlon": [
+      55.7518505,
+      37.7172397
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-def4",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Saint Petersburg metro: curved ‘M’",
+    "description": "Seven Russian cities have a metro, each with its own logo, useful whenever you are outside a station. Saint Petersburg: a curved ‘M’.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-def4.webp",
+    "maps_url": "https://maps.app.goo.gl/FPiZyfRo8yemt1LZ9",
+    "maps_latlon": [
+      59.9428264,
+      30.2786719
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-7959",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Nizhny Novgorod and Samara metro: plain ‘M’ with a lowered middle spike",
+    "description": "Seven Russian cities have a metro, each with its own logo, useful whenever you are outside a station. Nizhny Novgorod and Samara unfortunately share the same one: a plain red ‘M’ whose middle spike is lowered.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-7959.webp",
+    "maps_url": "https://maps.app.goo.gl/dziGwrBwteUCB5DY6",
+    "maps_latlon": [
+      56.2427369,
+      43.8564911
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-504f",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kazan metro: green ‘M’ with a diamond",
+    "description": "Seven Russian cities have a metro, each with its own logo, useful whenever you are outside a station. Kazan: a green ‘M’ with a diamond.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-504f.webp",
+    "maps_url": "https://maps.app.goo.gl/vj9iAEwiJSjeQ8TPA",
+    "maps_latlon": [
+      55.7870502,
+      49.1226588
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-6fc1",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Yekaterinburg metro: square pale green ‘M’",
+    "description": "Seven Russian cities have a metro, each with its own logo, useful whenever you are outside a station. Yekaterinburg: a square, pale green ‘M’.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-6fc1.webp",
+    "maps_url": "https://maps.app.goo.gl/VhVXZB4KNEqBKW7M6",
+    "maps_latlon": [
+      56.8363076,
+      60.5995401
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1571",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Novosibirsk metro: ‘M’ with an arch and a wave",
+    "description": "Seven Russian cities have a metro, each with its own logo, useful whenever you are outside a station. Novosibirsk: a red ‘M’ with an arch and a wave.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-1571.webp",
+    "maps_url": "https://maps.app.goo.gl/CwdS5oJxoSCr3R3v5",
+    "maps_latlon": [
+      55.0419543,
+      82.9169812
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-841d",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Russ billboards: city code on the plaque",
+    "description": "Russ rents billboard space throughout Russia. Its billboards are recognised by the blue bar running along the bottom, and in a bottom corner every one has a plaque with a code whose first two letters give the city, in Latin letters: for example VL for Volgograd.",
+    "category": "infrastructure",
+    "source_url": "https://docs.google.com/document/d/1pvu9vP6wkQXerVIaQNJPdP1LZF8WcRL0n40WD4VsTNs/edit",
+    "extracted_at": "2026-12-08T08:48:32.380422+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-841d.webp",
+    "maps_url": "https://maps.app.goo.gl/3K56Ab4S5HcC59uT8",
+    "maps_latlon": [
+      48.7284948,
+      44.5215728
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-58f8",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Belgorod houses: hipped roof and three street-facing windows",
+    "description": "The typical Belgorod house is relatively plain: a hipped roof, three windows facing the street, and an entrance on the side, usually hidden behind a fence or garage door. The design is remarkably consistent. Variations have two or four windows, a bangla roof (gable facing the street) or a side extension with an extra window. Walls are plaster, brick or wooden planks, never logs. On the guide’s map the style is strongest in Belgorod Oblast, present in Kursk, Voronezh and Stavropol, and occasional in Rostov. Most reliable in villages: in towns the style occurs in other regions too.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-58f8.webp",
+    "maps_url": "https://maps.app.goo.gl/HXMFdyRAydZAvR5GA",
+    "maps_latlon": [
+      50.7825022,
+      36.6588568
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-9902",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Volga architecture: onion dome motif",
+    "description": "Onion-dome shaped ornaments, big or small, are commonly found at the top of roofs or dormers throughout the whole Volga region, and are absent from other parts of Russia. A less bulgy dome shape is more common on the Upper Volga. On the guide’s map the core runs from Yaroslavl, Ivanovo, Vladimir and Moscow Oblast through Nizhny Novgorod, Chuvashia, Mordovia, Tatarstan, Ulyanovsk, Penza, Samara and Saratov down to Volgograd and Astrakhan; less common in Tver, Kostroma, Ryazan, Tambov and Bashkortostan.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-9902.webp",
+    "maps_url": "https://maps.app.goo.gl/wyiScKqES4zbkKQDA",
+    "maps_latlon": [
+      54.6840246,
+      45.2599939
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4085",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Upper and Middle Volga: connected gables",
+    "description": "Gables in the Volga region very often carry a wooden attachment at the corners between the rakes and the soffit, which gives them more depth. This is found only on the Upper and Middle Volga – it is absent downstream of Samara – and is also very common as far east as Bashkortostan. On the guide’s map the core is Ivanovo, Nizhny Novgorod, Mari El, Chuvashia, Mordovia, Kirov, Tatarstan, Ulyanovsk, Samara, Bashkortostan and Chelyabinsk; less common in Yaroslavl, Kostroma, Vladimir, Vologda, Udmurtia, Perm, Sverdlovsk and Orenburg.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4085.webp",
+    "maps_url": "https://maps.app.goo.gl/XBVx9zzKFAhKpCXT9",
+    "maps_latlon": [
+      56.9928371,
+      40.9235496
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-63ec",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Volga architecture: intricate window frames (nalichniki)",
+    "description": "Ornamental window frames exist in most of Russia (they only become rare in the Caucasus and around Saint Petersburg), but Volga architecture stands out for its particularly intricate wooden fretwork, known as ‘nalichniki’. They are at their most impressive in Ivanovo, Yaroslavl and Kostroma oblasts; the guide’s map then shades Vologda, Moscow Oblast, Vladimir, Nizhny Novgorod, Mari El, Chuvashia, Mordovia, Tatarstan, Ulyanovsk, Samara, Saratov, Volgograd and Astrakhan, with plainer frames across the rest of central Russia, the Urals and Western Siberia.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-63ec.webp",
+    "maps_url": "https://maps.app.goo.gl/etfknerkPnAKGCZc6",
+    "maps_latlon": [
+      56.5766662,
+      41.8688217
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-48ec",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Ivanovo detailing: carved walls, rakes and soffits",
+    "description": "On the Upper Volga, wooden detailing goes beyond the window frames to the walls, rakes and soffits. ‘Ivanovo’ style here means a style also very common in Yaroslavl, Vladimir and Kostroma (which has very little coverage). On the guide’s map: strongest in Ivanovo, Yaroslavl and Kostroma, present in Vladimir, Moscow Oblast and Nizhny Novgorod, occasional in Vologda.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-48ec.webp",
+    "maps_url": "https://maps.app.goo.gl/QbtR8UfQutrEptEu8",
+    "maps_latlon": [
+      57.3624032,
+      39.1403643
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3c5f",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Ivanovo: deeply inlaid gables",
+    "description": "Deeply inlaid (recessed) gables are not common, but if you see one you are most likely in Ivanovo Oblast. The guide’s map shades Ivanovo, and more lightly the neighbouring Vladimir and Moscow oblasts.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-3c5f.webp",
+    "maps_url": "https://maps.app.goo.gl/iEqc9yHXm9eqH1Vz9",
+    "maps_latlon": [
+      57.0044368,
+      42.2723399
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2241",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Tver dormers: large street-facing dormers",
+    "description": "On the uppermost reaches of the Volga, large dormers facing the street become very common and adorn almost every house in some towns and villages, particularly in Tver and Yaroslavl oblasts and the adjacent part of Moscow Oblast. The guide’s map also shades Vladimir, Ivanovo, Kostroma, Vologda and Arkhangelsk; street-facing dormers are common in Arkhangelsk too, but usually without the other Volga features and with styles of their own.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-2241.webp",
+    "maps_url": "https://maps.app.goo.gl/wD27fxyCJ6UxtrUr5",
+    "maps_latlon": [
+      58.0065569,
+      39.167481
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-8994",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Chuvash stripes: gables in alternating colours",
+    "description": "Of all the ethnic minorities, the Chuvash have the most distinct houses. The most distinctive feature is the gable with diagonal planks painted in alternating colours, usually blue and white; pillars or walls sometimes share the design. It is found less commonly in Tatarstan, and may appear in the regions adjacent to Chuvashia that have Chuvash minorities (Ulyanovsk, Mari El, Mordovia, Nizhny Novgorod) and in Bashkortostan.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-8994.webp",
+    "maps_url": "https://maps.app.goo.gl/jjQDQ6dLWrU87MJx5",
+    "maps_latlon": [
+      55.7212896,
+      46.1582635
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-cb66",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Chuvashia: curved gables and doubled roofs",
+    "description": "Several much rarer features are a strong indication of Chuvashia or the adjacent regions: a unique curved gable design, not unlike Dutch gables, and doubled or even tripled roofs.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-cb66.webp",
+    "maps_url": "https://maps.app.goo.gl/ErVXegTDaQEVR7CF8",
+    "maps_latlon": [
+      56.0634587,
+      47.2164701
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e15a",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Volga architecture: carved rake and soffit ornamentation",
+    "description": "Intricate carved wooden decorations hanging from the rakes and soffits are very popular in Volga architecture. The feature spreads far wider than the other Volga features – it is found on occasion in north-western and Arkhangelsk/Komi architecture – and the patterns get plainer the further east you go. On the guide’s map the core is the Volga from Yaroslavl, Ivanovo and Vladimir down to Volgograd and Astrakhan; less common from Leningrad, Novgorod and Tver to Arkhangelsk, Komi, Perm, Bashkortostan, Chelyabinsk and Orenburg.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-e15a.webp",
+    "maps_url": "https://maps.app.goo.gl/TTnPVjZeEdmarpSz7",
+    "maps_latlon": [
+      55.7744912,
+      41.6572558
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2b80",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Volga architecture: ‘fence pattern’ of tightly packed pikes",
+    "description": "Tightly packed wooden pikes, on gables or descending from the soffits, are a common feature of Volga architecture, especially on the Upper Volga. On the guide’s map the core is Kostroma, Ivanovo, Vladimir, Nizhny Novgorod, Mari El, Chuvashia and Mordovia; less common in Yaroslavl, Tatarstan, Ulyanovsk, Samara, Saratov, Volgograd and Astrakhan.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-2b80.webp",
+    "maps_url": "https://maps.app.goo.gl/iLPQQtUyjbiMsy5J6",
+    "maps_latlon": [
+      56.6480869,
+      47.9061967
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-ea46",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Bashkir soffits: wavy carving with spaced teeth",
+    "description": "In Bashkortostan the carved soffit decorations are less complex than on the Volga, usually wavy patterns marked by well-spaced teeth.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-ea46.webp",
+    "maps_url": "https://maps.app.goo.gl/abBKYv6h1SGbTmzz7",
+    "maps_latlon": [
+      53.7006988,
+      54.5225143
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-56e2",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Tatar teeth along the roof edges",
+    "description": "On top of the roof edges you can occasionally find these odd ‘teeth’ in Tatarstan, as well as in the adjacent parts of Samara, Ulyanovsk and Orenburg oblasts.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-56e2.webp",
+    "maps_url": "https://maps.app.goo.gl/ZjFm3qhY7iZVyonC9",
+    "maps_latlon": [
+      52.9318605,
+      54.7355881
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-dce1",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Middle Volga and Urals: raised houses on a brick base",
+    "description": "Two-storey houses made of a brick base with a wooden house built on top are often found in the larger settlements of the Middle Volga, most of all in Mari El and Nizhny Novgorod. They extend east across Chuvashia, Mordovia, Ulyanovsk, Tatarstan, Bashkortostan and Perm, and beyond the Urals through Sverdlovsk and Chelyabinsk as far as Kurgan.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-dce1.webp",
+    "maps_url": "https://maps.app.goo.gl/5sqPRwxVfKxNcQCP7",
+    "maps_latlon": [
+      56.8205396,
+      45.1181281
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d93e",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Steppe architecture: long white plastered houses",
+    "description": "Long, plain-looking houses coated in white plaster are especially common in Chelyabinsk and Orenburg oblasts. Given the density of coverage, steppe architecture means Chelyabinsk Oblast in the overwhelming majority of cases.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-d93e.webp",
+    "maps_url": "https://maps.app.goo.gl/rEyMmxH2weew3JD99",
+    "maps_latlon": [
+      52.2813308,
+      60.1976701
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-857c",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Steppe architecture: wide lime-brick houses with shallow roofs",
+    "description": "Wide houses with shallow roofs and lime-brick walls are another relatively common feature of the steppe architecture of Chelyabinsk and Orenburg oblasts, though less exclusive than the long white houses.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-857c.webp",
+    "maps_url": "https://maps.app.goo.gl/1JzNNKaWZauX3HPy6",
+    "maps_latlon": [
+      52.7990273,
+      59.5022713
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4412",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Steppe architecture: pale log houses",
+    "description": "Houses made of unusually light-coloured logs are a common feature of the steppe architecture of Chelyabinsk and Orenburg oblasts.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4412.webp",
+    "maps_url": "https://maps.app.goo.gl/yx4QXxKSDBekSqGB8",
+    "maps_latlon": [
+      53.178645,
+      61.0565639
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-2415",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Orenburg steppe: triangle motif on gables",
+    "description": "A triangle motif on the gables, often with a sun motif inside, seems unique to a very specific part of the Orenburg steppe just south of Orenburg city, around Sol-Iletsk.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-2415.webp",
+    "maps_url": "https://maps.app.goo.gl/VVRF53n5mhkP5LyR8",
+    "maps_latlon": [
+      51.0102181,
+      55.6248558
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-c503",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Bashkortostan: blue, green and red plastic sheeting",
+    "description": "Bashkortostan can usually be told apart by its excessive use of blue, green and red plastic sheeting on roofs and fences – so prevalent that Bashkir towns can sometimes be identified from afar by their coloured roofs. Such sheeting is far from exclusive to Bashkortostan, and excessive blue sheeting is also found in Tatarstan.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-c503.webp",
+    "maps_url": "https://maps.app.goo.gl/S7MtWAL5Thq7NfR46",
+    "maps_latlon": [
+      55.6785427,
+      58.2989845
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-504e",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Bashkortostan: flower motif on gates and walls",
+    "description": "This flower motif is almost completely unique to Bashkortostan. It can also be found in Bashkir-populated places of neighbouring regions such as Chelyabinsk Oblast.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-504e.webp",
+    "maps_url": "https://maps.app.goo.gl/2ev6k8VF9ARX3Hgr9",
+    "maps_latlon": [
+      54.9817856,
+      58.4852651
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-6e7b",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Arkhangelsk: half-circle motif on gables",
+    "description": "Gables in Arkhangelsk Oblast often feature a half-circle motif, with a relatively common tripled variant. It occurs more often on dormers than anywhere else.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-6e7b.webp",
+    "maps_url": "https://maps.app.goo.gl/ocGuS5r3txYdXP1y6",
+    "maps_latlon": [
+      63.6116139,
+      39.1190329
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4622",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Arkhangelsk and Komi: hanging finials",
+    "description": "Downward-pointing finials are relatively common in Arkhangelsk Oblast and the Komi Republic. They can also, more rarely, be found in minority regions of the Volga such as Udmurtia, Tatarstan, Bashkortostan and Kirov Oblast.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4622.webp",
+    "maps_url": "https://maps.app.goo.gl/1NRJDofudpoEZLQt6",
+    "maps_latlon": [
+      61.6811492,
+      50.7714844
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3aca",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Arkhangelsk and Komi: vertical beams supporting nothing",
+    "description": "Vertical beams that seem to support nothing, either rising from the ground or coming down from the roof, are often found on the larger houses of Arkhangelsk Oblast and the Komi Republic.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-3aca.webp",
+    "maps_url": "https://maps.app.goo.gl/tQwpvoaTvwCnDeFy7",
+    "maps_latlon": [
+      62.3604287,
+      44.0106084
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4d43",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Arkhangelsk and Komi: oddly shallow roofs",
+    "description": "Oddly shallow roofs are common in some parts of Arkhangelsk Oblast and the Komi Republic.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4d43.webp",
+    "maps_url": "https://maps.app.goo.gl/CUqWVxKNJ8Yn6JXS7",
+    "maps_latlon": [
+      61.1205765,
+      44.8055932
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-9979",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Arkhangelsk: thick rakes",
+    "description": "Houses in Arkhangelsk Oblast commonly have thicker rakes than typical Russian houses. The guide’s map also shades the Komi Republic, more lightly.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-9979.webp",
+    "maps_url": "https://maps.app.goo.gl/e5RwmWxHCFEPSh6w5",
+    "maps_latlon": [
+      61.1214238,
+      44.809837
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-9384",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Northern Komi: yellow plastic sheeting",
+    "description": "In the north of the Komi Republic you will find this very distinctive yellow plastic sheeting, which is exclusive to the area.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-9384.webp",
+    "maps_url": "https://maps.app.goo.gl/b6RZF3pgc4HkD8S18",
+    "maps_latlon": [
+      65.0308698,
+      53.9231618
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-61f1",
+    "country": "RU",
+    "tier": "manual",
+    "title": "North Caucasus republics: shoulder gables",
+    "description": "Gables with flat ‘shoulders’ on either side are very much a feature of the North Caucasian republics: Karachay-Cherkessia, Kabardino-Balkaria, North Ossetia, Ingushetia and Chechnya on the guide’s map.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-61f1.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-e899",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Krasnodar houses: brick with bangla roofs",
+    "description": "Villages of Krasnodar Krai (and Adygea) have a fairly specific and consistent look: mostly brick houses with bangla roofs whose gable faces the street. They can look a little like Belgorod houses, but are told apart by the ubiquity of bangla roofs, by metal elements and by the other common Caucasus features. Finials are quite common here, though not unique.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-e899.webp",
+    "maps_url": "https://maps.app.goo.gl/LdA9W4ZKEELo95Pq6",
+    "maps_latlon": [
+      45.2129807,
+      37.8949915
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4fd4",
+    "country": "RU",
+    "tier": "manual",
+    "title": "North Caucasus: metal roof ornamentation",
+    "description": "Metal ornamentation along roof ridges and soffits, on chimneys, and in the form of intricate drainage pipes is a very good indication of the North Caucasus, as it is almost non-existent elsewhere. The guide’s map shades Krasnodar Krai, Adygea, Karachay-Cherkessia, Kabardino-Balkaria, North Ossetia, Ingushetia and Chechnya. The flower-pot design seems limited to Ingushetia, and star-and-crescent ornaments are only common in Chechnya.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4fd4.webp",
+    "maps_url": "https://maps.app.goo.gl/ZpaB5eCBt33cb3rj6",
+    "maps_latlon": [
+      44.2072474,
+      42.0505786
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-0af3",
+    "country": "RU",
+    "tier": "manual",
+    "title": "North Caucasus: brick colour from west to east",
+    "description": "The dominant brick changes from west to east along the Caucasus: regular red brick in Krasnodar Krai (and Rostov, Stavropol and Adygea on the guide’s map), white lime brick in Karachay-Cherkessia, increasingly dark red brick in Kabardino-Balkaria, North Ossetia and Ingushetia, peaking in Chechnya, then more mixed brick types in Dagestan, with beige lime brick dominating in Derbent.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-0af3.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-838c",
+    "country": "RU",
+    "tier": "manual",
+    "title": "North Caucasus: metal-coated chimneys",
+    "description": "Metal-coated chimneys are, along with metal ornamentation, very common in the North Caucasus: Krasnodar Krai, Adygea, Karachay-Cherkessia, Kabardino-Balkaria, North Ossetia, Ingushetia and Chechnya. They are found less commonly in Dagestan, Stavropol, Kalmykia, Rostov and Astrakhan, and as far north as Belgorod, Voronezh and Volgograd.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-838c.webp",
+    "maps_url": "https://maps.app.goo.gl/q3BEqUUDtsC82GpLA",
+    "maps_latlon": [
+      43.68777,
+      43.664876
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-5ed4",
+    "country": "RU",
+    "tier": "manual",
+    "title": "North Ossetia and Ingushetia: integrated driveway gates",
+    "description": "In North Ossetia–Alania most houses have an integrated driveway with a large, often decorated entrance. These can also be found in Ingushetia.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-5ed4.webp",
+    "maps_url": "https://maps.app.goo.gl/1fuDoAQtuuXtUPs88",
+    "maps_latlon": [
+      43.0661071,
+      44.6665617
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-3839",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Chechen estates: symmetrical dark red brick compounds",
+    "description": "Much of Chechnya was destroyed in the wars of the 1990s, so almost everything is new. The vast majority of houses are made of very clean, distinctly dark red brick. Chechen houses are usually large and detached from their neighbours; the most distinct style is the large estate with two symmetrical sections on either side leading to the main building.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-3839.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-bc00",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Krasnodar Krai: vine supports over driveways",
+    "description": "Russia has a wine-growing region, largely in Krasnodar Krai, with more vineyards towards Crimea. Many houses have metal supports around the driveway for vines to grow on and form a canopy. They are much more common in Krasnodar Krai, and found less commonly along the whole northern edge of the Caucasus, from Adygea and Karachay-Cherkessia to Chechnya.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-bc00.webp",
+    "maps_url": "https://maps.app.goo.gl/YxQK78yL3TEyFxCQ9",
+    "maps_latlon": [
+      45.1967373,
+      37.1572014
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-4c2c",
+    "country": "RU",
+    "tier": "manual",
+    "title": "North-west architecture: plain houses with doubled corner beams",
+    "description": "In Leningrad, Pskov and Novgorod oblasts the houses are quaint but plain, in soft colours, with none of the intricate ornamentation, patterned walls, hipped roofs or eye-catching colours seen elsewhere. One distinctive feature is the corners: houses usually have two beams on each corner instead of one, a ‘corner within the corner’ more prominent than anywhere else. The guide’s map also shades Tver and Smolensk oblasts, more lightly.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4c2c.webp",
+    "maps_url": "https://maps.app.goo.gl/vo6NLUYY4MyfZQ748",
+    "maps_latlon": [
+      60.2326396,
+      34.6256931
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-b81e",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Central Russia: messy ‘Brazilian’ architecture",
+    "description": "‘Brazilian architecture’ is a community meme for architecture that is both poor in quality and creative: extensions or roofs built with no consistency of material or style with the rest of the house, asymmetrical roofs, and neighbourhoods with no common look at all. While most of Russia has a distinctive architecture, the region just south of Moscow is characterised by this general messiness – particularly around Tambov, Lipetsk and Tula, stretching through Bryansk, Kaluga, Oryol, Ryazan, Voronezh and Penza all the way to Saratov, Volgograd, Ulyanovsk and Samara.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-b81e.webp",
+    "maps_url": "https://maps.app.goo.gl/xFWFTR3D6PAfDsF17",
+    "maps_latlon": [
+      51.8638195,
+      43.5923989
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-dddf",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Lower Volga: ornate Volga woodwork with shoddy extensions",
+    "description": "The Lower Volga mixes the ‘Brazilian’ architecture of central European Russia with the Volga architecture found upstream. Particularly in Volgograd and Astrakhan oblasts (and, less so, Saratov) you find many ornately carved window frames, onion-dome motifs and decorated soffits and gables, but with ugly extensions or next to shoddily built modern houses. There is also a lot more brick than further upstream.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-dddf.webp",
+    "maps_url": "https://maps.app.goo.gl/1LheNaLM2stLVM469",
+    "maps_latlon": [
+      46.3447604,
+      47.9863498
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-7b66",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Astrakhan: rusty roofs",
+    "description": "In Astrakhan Oblast specifically, most roofs are very rusty. Villages dominated by rusty roofs can also sometimes be found in Kalmykia and northern Dagestan.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-7b66.webp",
+    "maps_url": "https://maps.app.goo.gl/XY8Go6uQfcQgrKUV7",
+    "maps_latlon": [
+      47.1614148,
+      47.4612003
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-ba37",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kaliningrad architecture: tiled roofs and plastered brick",
+    "description": "Houses in Kaliningrad Oblast look like nowhere else in Russia and are much closer to Baltic architecture, with German elements nearer Kaliningrad city and on historical buildings. Roofs are often tiled – extremely rare in Russia, where corrugated metal or plastic sheeting dominates. Houses are generally very plain, made of plaster-coated brick or lime brick; unlike in the north-west, wooden planks are rare even on gables. Roofs that jut out very slightly to the side also seem exclusive to Kaliningrad. In the suburbs of Kaliningrad city, distinctly German-style houses, clean streets and the absence of exposed gas pipes look decidedly non-Russian.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-ba37.webp",
+    "maps_url": "https://maps.app.goo.gl/piUh6YKBg3hQtQRR8",
+    "maps_latlon": [
+      54.8626739,
+      19.9401983
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-cbab",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Kaluga and south of Moscow: street-facing door porches",
+    "description": "Door porches facing the street are a lot more common in the oblasts just south of Moscow, and especially in Kaluga Oblast. In Kaluga they usually adorn the more traditional village houses and are well decorated; in the other oblasts (Bryansk, Oryol, Kursk, Tula, Lipetsk, Voronezh, Tambov, Ryazan, Penza and Moscow Oblast on the guide’s map) they contrast with the messy ‘Brazilian’ architecture.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-cbab.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-b859",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Steppes and Siberia: large rectangular shutters with painted squares",
+    "description": "Large rectangular shutters with painted squares, typically baby blue (other blues and greens are common variants), are very common in the steppes and east of the Urals. It is a large area, but they are almost completely absent from the other regions, which makes the meta reliable. The guide’s map shades the southern belt from Voronezh, Rostov, Volgograd and Astrakhan through the Middle Volga and the southern Urals, then all of southern Siberia; lighter in Krasnodar, Stavropol, Dagestan and Sverdlovsk. The map stops near Lake Baikal: the regions further east are assumed to continue.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-b859.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-f479",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Volga to Siberia: diagonal gable planks",
+    "description": "Gable planks arranged diagonally are a Volga feature that has spread eastwards through the rest of Siberia. They can be used to rule out the westernmost part of the country. Mixed gables (diagonal plus vertical or horizontal planks) do not count: they occur frequently in the far west. On the guide’s map the range starts at Arkhangelsk, Vologda, Kostroma, Ivanovo, Vladimir, Nizhny Novgorod, Mordovia, Saratov and Volgograd and covers everything further east; the map stops near Lake Baikal and the regions beyond are assumed to continue.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-f479.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-4bd6",
+    "country": "RU",
+    "tier": "manual",
+    "title": "East of the Volga: walls of vertical planks",
+    "description": "Walls made of vertically arranged wooden planks are another way of ruling out large parts of western Russia. Mixed types, such as vertical plus horizontal planks, do not follow this rule, and it should not be relied upon for modern houses. On the guide’s map the range starts at Voronezh, Saratov, Penza, Ulyanovsk, Chuvashia, Mari El and Komi and covers everything further east (lighter in Volgograd, Kirov and Udmurtia); the map stops near Lake Baikal and the regions beyond are assumed to continue.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-4bd6.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
+  },
+  {
+    "id": "man-2c1a",
+    "country": "RU",
+    "tier": "manual",
+    "title": "Western Russia: walls of vertical and horizontal planks",
+    "description": "Walls combining vertical and horizontal planks can be found anywhere houses are commonly made of wood, but they are much more common in the west of the country: from Murmansk, Karelia and Arkhangelsk down to Bryansk, Kursk, Voronezh, Tambov and Penza, and east to Vologda, Kostroma and Nizhny Novgorod on the guide’s map.",
+    "category": "architecture",
+    "source_url": "https://docs.google.com/document/d/1NlTQU4z139rB1r55J6k0GhWuD1FuGjJQXayUa1hBOKY/edit",
+    "extracted_at": "2026-12-08T08:48:39.060199+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/RU/images/man-2c1a.webp",
+    "maps_url": null,
+    "maps_latlon": null,
+    "overlay": null
   }
 ]
