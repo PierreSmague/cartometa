@@ -179,7 +179,8 @@ the local git repository, and anything that is not `main` goes out as a
 *preview* on a `<branch>.cartometa.pages.dev` URL without touching the site.
 The deployment succeeds, but `cartometa.com` stays on the previous version.
 
-`cartometa-build` produces a self-contained, gitignored `dist/`: geometries
+`cartometa-build` produces a self-contained, gitignored `dist/` (unless the
+images are served from a bucket, see below): geometries
 simplified and split per country, images in two sizes, content fingerprints
 for caching. Since the source images live in `input/`, which is not versioned,
 the site can only be built locally.
@@ -195,6 +196,76 @@ rebuilds it.
 Useful options: `--skip-images` to iterate fast on the code,
 `--simplify-tolerance` to tune outline detail (default 0.01°, capped by the
 size of each footprint).
+
+### Images in a bucket (past the 20,000-file cap)
+
+Cloudflare Pages refuses a deployment of more than 20,000 files on the free
+plan, and the images are two files per meta: around 9,900 metas, publishing
+fails. The way out is to serve the images from an R2 bucket. The deployment
+then carries the site alone — a dozen files plus one JSON per country — and the
+cap stops depending on the number of metas.
+
+Publishing becomes three commands instead of two, in this order:
+
+```
+uv run cartometa-build
+uv run cartometa-push-images
+npx wrangler pages deploy dist --project-name cartometa --branch main
+```
+
+With an absolute image base, `cartometa-build` writes the images to `dist-img/`
+(gitignored, never wiped) instead of `dist/img/`, and the manifest tells the
+site to load them from the bucket. `cartometa-push-images` copies to the bucket
+whatever `dist/` references and the bucket lacks, lists the bucket again to
+check nothing is missing, and fetches one image through its public address. It
+exits with an error as long as the site would go live with a broken image:
+**deploy only after it has said `dist can be deployed`**. It is safe to re-run,
+and resumes an interrupted upload. `--dry-run` only reports the count.
+
+The first push sends every image and takes a while; the following ones only
+send what is new.
+
+Both settings live in the environment, for the same reason as the Google key
+below — a build that forgets them would silently put the images back into
+`dist/`:
+
+```
+export CARTOMETA_IMAGE_BASE=https://img.cartometa.com/    # public address, trailing slash
+export CARTOMETA_IMAGE_REMOTE=r2:cartometa-img            # rclone remote:bucket
+```
+
+(`setx NAME value` on Windows.) To preview locally a meta whose image is not
+pushed yet, build a self-contained site with `--image-base img/`.
+
+One-off setup, in the Cloudflare account that hosts the site:
+
+1. **Create the bucket.** Enable R2 in the dashboard, then
+   `npx wrangler r2 bucket create cartometa-img`. The free tier covers 10 GB
+   (roughly 80,000 metas at the current image sizes), 1 million writes and
+   10 million reads a month, with no egress fee.
+2. **Give it a public address.** In the bucket: *Settings → Custom Domains →
+   Add*, `img.cartometa.com`. The domain has to be a zone of the same account.
+   Do not publish through the `r2.dev` address: it is rate-limited and not
+   cached.
+3. **Create an API token** for the upload: *R2 → Manage API tokens*, permission
+   *Object Read & Write*, restricted to this bucket. Note the access key ID and
+   the secret; they are shown once.
+4. **Install and configure rclone** (`brew install rclone`,
+   `winget install Rclone.Rclone`). The token stays in rclone's own
+   configuration, outside the repository:
+
+   ```
+   rclone config create r2 s3 provider=Cloudflare \
+     access_key_id=<ACCESS_KEY_ID> secret_access_key=<SECRET_ACCESS_KEY> \
+     endpoint=https://<ACCOUNT_ID>.r2.cloudflarestorage.com no_check_bucket=true
+   ```
+
+   `no_check_bucket` matters: a token restricted to objects may not create or
+   inspect the bucket, and rclone tries to before its first upload.
+
+Nothing is ever deleted from the bucket. Image names carry a fingerprint of
+their content, so a new version of an image is a new object and the old one
+simply stops being referenced.
 
 ### Google base map (optional)
 

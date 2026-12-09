@@ -287,19 +287,72 @@ def test_image_base_is_in_the_manifest(projet):
     assert _manifeste(dist)["image_base"] == "img/"
 
 
-def test_a_custom_image_base_does_not_move_the_images_on_disk(projet):
-    """The escape hatch for the file cap: changing `image_base` must only change the
-    prefix written into the manifest. The images are still always written under
-    `out_dir / IMAGE_BASE`, ready to be synced to a bucket with no code change."""
+def test_an_absolute_image_base_moves_the_images_out_of_the_deployment(projet):
+    """The way out of the file cap. `wrangler pages deploy dist` uploads everything
+    under `dist/` and cannot exclude anything: images left inside would still count,
+    whatever the manifest says. So they are written to the sibling `dist-img/`, laid
+    out like the bucket, and `dist/` holds none."""
     dist = projet / "dist"
+
+    resultat = build_site(
+        projet / "data", dist, projet / "viewer", ["PL"],
+        image_base="https://cdn.example/i/",
+    )
+
+    assert _manifeste(dist)["image_base"] == "https://cdn.example/i/"
+    assert not list(dist.rglob("*.webp"))
+    meta = _fichier_pays(dist, "PL")["metas"]["pl1"]
+    assert (projet / "dist-img" / meta["thumb"]).is_file()
+    assert (projet / "dist-img" / meta["full"]).is_file()
+    assert resultat["images_dir"] == str(projet / "dist-img")
+
+
+def test_images_served_from_a_bucket_do_not_count_against_the_cap(projet):
+    """The count the build reports is what the deployment carries: the same site,
+    built for a bucket, weighs exactly its two images less."""
+    dist = projet / "dist"
+
+    dedans = build_site(projet / "data", dist, projet / "viewer", ["PL"])
+    dehors = build_site(
+        projet / "data", dist, projet / "viewer", ["PL"],
+        image_base="https://cdn.example/i/",
+    )
+
+    assert dedans["images_dir"] is None
+    assert dehors["files"] == dedans["files"] - 2
+
+
+def test_an_image_missing_from_the_external_directory_stops_the_build(projet, monkeypatch):
+    """Out of `dist/` must not mean out of the integrity check: the build knows where
+    it wrote the images, and a missing one is the same corrupted build as before."""
+    dist = projet / "dist"
+    monkeypatch.setattr(
+        "cartometa.build.site.render_image_pair",
+        lambda *a, **k: {"thumb": "pl1.t.00000000.webp", "full": "pl1.f.00000000.webp"},
+    )
+
+    with pytest.raises(SystemExit, match="Corrupted build"):
+        build_site(
+            projet / "data", dist, projet / "viewer", ["PL"],
+            image_base="https://cdn.example/i/",
+        )
+
+
+def test_the_external_image_directory_survives_the_next_build(projet):
+    """`dist/` is wiped on every build; the images directory is not. Its names are
+    content fingerprints, so what is there is what some build published — the
+    bucket keeps it too."""
+    dist = projet / "dist"
+    (projet / "dist-img" / "PL").mkdir(parents=True)
+    ancien = projet / "dist-img" / "PL" / "old.t.12345678.webp"
+    ancien.write_bytes(b"x")
 
     build_site(
         projet / "data", dist, projet / "viewer", ["PL"],
         image_base="https://cdn.example/i/",
     )
 
-    assert _manifeste(dist)["image_base"] == "https://cdn.example/i/"
-    assert (dist / "img" / "PL").exists()
+    assert ancien.exists()
 
 
 def test_the_templates_receive_the_fingerprinted_names(projet):
@@ -687,7 +740,7 @@ def test_build_site_raises_systemexit_when_the_check_fails(monkeypatch, projet):
 
     appels = []
 
-    def faux_verifier(out_dir, manifeste):
+    def faux_verifier(out_dir, manifeste, images_dir=None):
         appels.append((out_dir, manifeste))
         return site.ResultatVerification(["dist/fantome.json"], False)
 

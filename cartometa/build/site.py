@@ -19,10 +19,19 @@ from cartometa.geo.reference import country_geometry
 # Cloudflare Pages refuses a deployment beyond 20,000 files. We warn well ahead
 # of that so the wall is seen coming months in advance: the workaround (moving
 # the images to R2) takes an hour or two, not five minutes of panic.
+#
+# Only the files of `out_dir` count. With an absolute `image_base` the images are
+# written next to it (see `images_dir_for`) and never enter the deployment: the
+# two files per meta that made up nearly the whole count are gone from it.
 FILE_COUNT_LIMIT = 20_000
 FILE_COUNT_WARNING = 15_000
 
 IMAGE_BASE = "img/"
+# Suffix of the sibling directory that receives the images once they are served
+# from object storage: `dist/` -> `dist-img/`. A sibling rather than a child,
+# because `wrangler pages deploy dist` uploads everything under `dist/` and has no
+# exclusion list: anything left inside would still count against the cap.
+EXTERNAL_IMAGES_SUFFIX = "-img"
 
 # Assets copied from `viewer/` under a fingerprinted name, and the placeholder
 # they replace in the HTML templates. Adding them here is enough: the copy loop,
@@ -136,13 +145,34 @@ def _base_est_absolue(image_base: str) -> bool:
     return bool(a_un_schema) or image_base.startswith("//")
 
 
-def verifier_integrite(out_dir: Path, manifeste: dict) -> ResultatVerification:
+def images_dir_for(out_dir: Path, image_base: str) -> Path:
+    """Where the images of a build are written.
+
+    A relative base is a path inside the deployment: the images go where the
+    manifest will look for them. An absolute base means object storage: the
+    images go to a sibling of `out_dir`, laid out exactly like the bucket
+    (`<CC>/<name>.webp`), so that pushing them is a plain copy and deploying
+    `out_dir` cannot take them along.
+    """
+    if _base_est_absolue(image_base):
+        return out_dir.parent / f"{out_dir.name}{EXTERNAL_IMAGES_SUFFIX}"
+    return out_dir / image_base
+
+
+def verifier_integrite(
+    out_dir: Path, manifeste: dict, images_dir: Path | None = None
+) -> ResultatVerification:
     """Check that every path referenced by the manifest really exists on disk:
-    the global index, each country file, and — except when `image_base` points to
-    external storage — the thumbnail (`thumb`) and the full-size image (`full`) of
-    each meta. Also checks the page itself: `index.html`, `_headers`, and every
-    fingerprinted asset declared in `ACTIFS_STATIQUES` (script, stylesheet,
-    favicons). `licence.html` stays optional: its presence is not required here.
+    the global index, each country file, and the thumbnail (`thumb`) and the
+    full-size image (`full`) of each meta. Also checks the page itself:
+    `index.html`, `_headers`, and every fingerprinted asset declared in
+    `ACTIFS_STATIQUES` (script, stylesheet, favicons). `licence.html` stays
+    optional: its presence is not required here.
+
+    The images are looked for in `images_dir` when it is given — the build always
+    gives it, wherever it wrote them. Without it they are looked for under
+    `out_dir / image_base`, and set aside when that base is absolute: replayed on
+    a `dist/` alone, there is no telling where its images were written.
 
     A pure function, free of side effects: it only inspects `out_dir` and the
     already-written `manifeste`, which makes it testable without building a
@@ -183,7 +213,9 @@ def verifier_integrite(out_dir: Path, manifeste: dict) -> ResultatVerification:
             manquants.append(str(chemin_index))
 
     image_base = manifeste.get("image_base", IMAGE_BASE)
-    images_ignorees = _base_est_absolue(image_base)
+    images_ignorees = images_dir is None and _base_est_absolue(image_base)
+    if images_dir is None:
+        images_dir = out_dir / image_base
 
     for code, entree in manifeste.get("countries", {}).items():
         fichier_rel = entree.get("file")
@@ -214,7 +246,7 @@ def verifier_integrite(out_dir: Path, manifeste: dict) -> ResultatVerification:
                 relatif = meta.get(cle)
                 if relatif is None:
                     continue
-                chemin_image = out_dir / image_base / relatif
+                chemin_image = images_dir / relatif
                 if not chemin_image.exists():
                     manquants.append(str(chemin_image))
 
@@ -259,12 +291,22 @@ def build_site(
     image_base: str = IMAGE_BASE,
     site_url: str = SITE_URL,
     google_key: str = "",
+    images_dir: Path | None = None,
 ) -> dict:
-    """Produce a complete, self-contained `dist/`.
+    """Produce a complete `dist/` — self-contained unless `image_base` is absolute.
 
     Clean slate on every call: a country removed from the sources has to disappear
     from the site, not survive as an orphan file the deployment would republish.
+
+    With an absolute `image_base` the images are written to `images_dir` (by
+    default the sibling `<out_dir>-img/`) instead of `out_dir`: they are served
+    from object storage and must be pushed there before `out_dir` is deployed.
+    That directory is never wiped. Its file names carry a content fingerprint, so
+    a leftover can only be an image some earlier build published — and it is
+    exactly what the bucket holds too, since nothing is ever deleted there.
     """
+    if images_dir is None:
+        images_dir = images_dir_for(out_dir, image_base)
     jeu = build_dataset(
         data_dir, countries, tolerance, outline_de=_fabrique_contours(data_dir)
     )
@@ -306,7 +348,7 @@ def build_site(
                     # No screenshot to encode: the title on the car's colour.
                     noms = render_tile_pair(
                         meta["title"], meta.get("color"),
-                        out_dir / IMAGE_BASE / pays, identifiant.replace("/", "-"),
+                        images_dir / pays, identifiant.replace("/", "-"),
                     )
                     meta["thumb"] = f"{pays}/{noms['thumb']}"
                     meta["full"] = f"{pays}/{noms['full']}"
@@ -317,7 +359,7 @@ def build_site(
                 # expects a NAME, so the stem is flattened — the id itself keeps
                 # its slashes everywhere else.
                 noms = render_image_pair(
-                    Path(source), out_dir / IMAGE_BASE / pays,
+                    Path(source), images_dir / pays,
                     identifiant.replace("/", "-"), cache_images,
                     overlay=Path(trace) if trace else None,
                 )
@@ -393,21 +435,27 @@ def build_site(
     # concurrent write that overwrote it halfway through) must never declare itself
     # complete. Lived through for real once — a surviving build reported 1710 metas
     # across 45 countries while only 11 country files still existed on disk.
-    verification = verifier_integrite(out_dir, manifeste)
+    verification = verifier_integrite(out_dir, manifeste, images_dir)
     if verification.manquants:
         n = len(verification.manquants)
         apercu = "\n".join(f"  - {chemin}" for chemin in verification.manquants[:5])
         raise SystemExit(
             f"Corrupted build: {n} path(s) referenced by the manifest are absent "
-            f"from {out_dir} - this dist/ must not be deployed.\n"
+            f"on disk - this dist/ must not be deployed.\n"
             f"{apercu}"
         )
 
+    # What the deployment will carry, and nothing else: images written outside
+    # `out_dir` are not part of it and do not count against the cap.
     fichiers = sum(1 for p in out_dir.rglob("*") if p.is_file())
+    images_externes = not images_dir.resolve().is_relative_to(out_dir.resolve())
     return {
         "metas": nombre_metas,
         "countries": {p: e["count"] for p, e in manifeste_pays.items()},
         "files": fichiers,
+        # None when the images ship inside `out_dir`; otherwise the directory to
+        # push to object storage before deploying.
+        "images_dir": str(images_dir) if images_externes else None,
         "legacy_statuses": jeu.legacy_statuses,
         "orphans": jeu.orphans,
         "unknown_overrides": jeu.unknown_overrides,
