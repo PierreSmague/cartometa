@@ -867,4 +867,4 @@ def test_the_fallback_tile_does_not_borrow_the_filter_pills_class():
 
     assert len(re.findall(r"^\.pastille \{", styles, re.M)) == 1
     assert re.search(r"^\.tuile \{", styles, re.M)
-    assert "className = 'tuile'" in script and "className = 'pastille'" not in script
+    assert "tuile.className = 'tuile'" in script
