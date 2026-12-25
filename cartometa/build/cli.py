@@ -12,6 +12,7 @@ from cartometa.build.site import (
     FILE_COUNT_WARNING,
     IMAGE_BASE,
     SITE_URL,
+    _base_est_absolue,
     build_site,
 )
 
@@ -21,6 +22,39 @@ from cartometa.build.site import (
 # nothing caught the omission. Setting it once in the environment makes any
 # later build complete by default.
 GOOGLE_KEY_ENV = "CARTOMETA_GOOGLE_KEY"
+
+# Fallback for `--image-base`, for the same reason as the key above: once the
+# images live in a bucket, a build that forgets the option would quietly write
+# them back into `dist/` and aim the manifest at `img/`. Under the file cap that
+# deploys a site serving a second copy of every image; over it, the deployment
+# is refused. Set once in the environment, every later build is right by default.
+IMAGE_BASE_ENV = "CARTOMETA_IMAGE_BASE"
+
+
+def verifier_base_images(base: str) -> None:
+    """Reject an image base the site could not load a single image from.
+
+    The front end builds an image URL by plain concatenation, `image_base + name`:
+    without the trailing slash, `https://img.example.com` + `PL/x.webp` names a
+    host that does not exist. And only `https://` is of any use to a browser on an
+    https page — `s3://` or `r2:` name a place to push to, not a place to read
+    from. Neither mistake is visible before the site is live.
+    """
+    if not base.endswith("/"):
+        raise SystemExit(
+            f"The image base {base!r} must end with a slash: the site appends "
+            f"the image name to it as-is.\n"
+            f"Check --image-base, or {IMAGE_BASE_ENV} if the option is absent."
+        )
+    if _base_est_absolue(base) and not base.startswith("https://"):
+        raise SystemExit(
+            f"The image base {base!r} is not an https:// URL: a browser could not "
+            f"load the images from it.\n"
+            f"It is the public address of the bucket (its custom domain), not the "
+            f"rclone remote the images are pushed to.\n"
+            f"Check --image-base, or {IMAGE_BASE_ENV} if the option is absent."
+        )
+
 
 # Documented shape of a Google browser key: "AIza" followed by 35 characters.
 # We check it because nothing else does: the build copies the value into the
@@ -69,11 +103,22 @@ def main() -> None:
         help="Skips image encoding - to iterate fast on the code.",
     )
     analyseur.add_argument(
-        "--image-base", default=IMAGE_BASE,
+        "--image-base", default=os.environ.get(IMAGE_BASE_ENV) or IMAGE_BASE,
         help=(
             "Prefix of the image URLs in the manifest. Passing an absolute URL "
-            "(an R2 bucket on a custom domain) moves the images out of the "
-            f"deployment without touching the code. Default: {IMAGE_BASE}"
+            "(an R2 bucket on a custom domain, e.g. https://img.cartometa.com/) "
+            "moves the images out of the deployment: they are written next to "
+            "--out, to be pushed with cartometa-push-images, and no longer "
+            "count against the Cloudflare Pages file cap. Failing the option, "
+            f"the {IMAGE_BASE_ENV} environment variable is read. "
+            f"Default: {IMAGE_BASE}"
+        ),
+    )
+    analyseur.add_argument(
+        "--images-out", type=Path, default=None,
+        help=(
+            "Where to write the images. Default: under --out for a relative "
+            "--image-base, the sibling <out>-img/ for an absolute one."
         ),
     )
     analyseur.add_argument(
@@ -103,6 +148,7 @@ def main() -> None:
     # key would be wasted, and above all the resulting dist/ would be fit for
     # the bin.
     verifier_cle_google(arguments.google_key)
+    verifier_base_images(arguments.image_base)
 
     pays = [c.upper() for c in arguments.countries] or discover_countries(arguments.data)
     if not pays:
@@ -115,19 +161,39 @@ def main() -> None:
         arguments.data, arguments.out, arguments.viewer, pays,
         arguments.simplify_tolerance, arguments.skip_images,
         arguments.image_base, arguments.site_url, arguments.google_key,
+        arguments.images_out,
     )
 
     detail = ", ".join(f"{p} {n}" for p, n in resultat["countries"].items())
     print(f"{resultat['metas']} metas published to {resultat['output']} ({detail})")
-    print(f"{resultat['files']} files")
+    print(f"{resultat['files']} files to deploy")
 
+    if resultat["images_dir"] and not arguments.skip_images:
+        print(
+            f"\nThe images are in {resultat['images_dir']}, outside the deployment: "
+            f"the site will load them from {arguments.image_base}\n"
+            f"Push them BEFORE deploying, or the site goes live with broken "
+            f"images:\n"
+            f"    uv run cartometa-push-images"
+        )
     if resultat["files"] >= FILE_COUNT_WARNING:
+        if resultat["images_dir"]:
+            remede = (
+                "The images are already out of the deployment: what is left is "
+                "the site itself, and that should not happen. Look at what "
+                f"{resultat['output']} contains."
+            )
+        else:
+            remede = (
+                "Way out: serve the images from an R2 bucket - see \"Images in "
+                "a bucket\" in the README, then build with --image-base (or "
+                f"{IMAGE_BASE_ENV})."
+            )
         print(
             f"\nWarning: {resultat['files']} files, against a limit of "
             f"{FILE_COUNT_LIMIT} per Cloudflare Pages deployment.\n"
             f"At the cap it is the publication that fails, not the live site.\n"
-            f"Workaround: move img/ to an R2 bucket and change `image_base` "
-            f"in the manifest."
+            f"{remede}"
         )
     if resultat["legacy_statuses"]:
         print(
