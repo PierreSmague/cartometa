@@ -1310,5 +1310,784 @@
     "maps_url": null,
     "maps_latlon": null,
     "overlay": null
+  },
+  {
+    "id": "man-0bb5",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Desert (Bushmanland)",
+    "description": "The landscape is really flat, with pretty much no vegetation. The only exception is little grass bushes. The Bushmanland plain, roughly between Pofadder, Kenhardt, Prieska, Carnarvon and Calvinia.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-0bb5.webp",
+    "maps_url": "https://maps.app.goo.gl/r65hBDFFoAB9S8Z6A",
+    "maps_latlon": [
+      -29.2878169,
+      21.5769502
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-130a",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "North mountains (Aggeneys–Pofadder)",
+    "description": "Looks out of place: it looks like the desert, but you have fairly tall hills either in the background or all around you. Along the N14 from Springbok past Aggeneys to Pofadder, and near Augrabies.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-130a.webp",
+    "maps_url": "https://maps.app.goo.gl/g3deWwCqMvUFrb1P6",
+    "maps_latlon": [
+      -29.0781903,
+      19.1345903
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-10b1",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Southern west coast",
+    "description": "Very sandy, like the northern part of the west coast, but with far more vegetation. The coast from north of Cape Town to Langebaan, Saldanha, Vredenburg and Velddrif.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-10b1.webp",
+    "maps_url": "https://maps.app.goo.gl/pbooerQWmXuJP6Vm6",
+    "maps_latlon": [
+      -32.8576245,
+      18.2054498
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-0648",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "George area",
+    "description": "Very hilly, with far more vegetation than the wheat hills, and the towns are very jungly. The Garden Route coast from Mossel Bay past George and Knysna to Plettenberg Bay.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-0648.webp",
+    "maps_url": "https://maps.app.goo.gl/5UrjbmLm78Ti2Z1y5",
+    "maps_latlon": [
+      -33.9412978,
+      23.3073152
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-999a",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Cape Town mountains",
+    "description": "Similar to the Western Cape mountains, but with more random stones lying around. The Cape Peninsula, from Cape Town down to Cape Point.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-999a.webp",
+    "maps_url": "https://maps.app.goo.gl/GUeP4419ZFxPiDVB7",
+    "maps_latlon": [
+      -34.2061065,
+      18.4240298
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-f656",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Lutzville area",
+    "description": "Looks like the coast area, but with random hills popping out. Around Lutzville, Vredendal and Klawer, down towards Lambert's Bay.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-f656.webp",
+    "maps_url": "https://maps.app.goo.gl/rGiraUHJcYw6TGHJ7",
+    "maps_latlon": [
+      -31.8510407,
+      18.3949952
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-d35b",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "South coast and mountains (Overberg)",
+    "description": "You see the coast almost every time, with pretty big mountains on the other side. The coast from Gordon's Bay via Betty's Bay, Kleinmond and Hermanus to Gansbaai.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-d35b.webp",
+    "maps_url": "https://maps.app.goo.gl/aCv6UcEuSFivd6D59",
+    "maps_latlon": [
+      -34.3418226,
+      18.9830419
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-8ee7",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "South coast (Agulhas to Mossel Bay)",
+    "description": "Looks similar to the west coast, but more hilly. The coast from Gansbaai and Agulhas past Still Bay to Mossel Bay.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-8ee7.webp",
+    "maps_url": "https://maps.app.goo.gl/JVaFZKpJ81b7gHrQ9",
+    "maps_latlon": [
+      -34.6806034,
+      20.0358947
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-0bde",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Backside of the Cape mountains",
+    "description": "Looks like the desert with hills, and you often see flower bushes. It can look greener further east, towards the Gqeberha region. Inland of the Cape Fold mountains, from the Knersvlakte and Tankwa Karoo across the Little Karoo to the Baviaanskloof.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-0bde.webp",
+    "maps_url": "https://maps.app.goo.gl/Mnsr7EGjfKzvMgEP6",
+    "maps_latlon": [
+      -32.8833096,
+      20.9529594
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-a7cc",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Central valley (Great Karoo)",
+    "description": "A mix of the desert and the backside mountains: flat, but you often see mountains or hills in the background, and you won't see the grass bushes. The Great Karoo plain from Leeu-Gamka and Prince Albert past Beaufort West and Aberdeen to Somerset East (KwaNojoli).",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-a7cc.webp",
+    "maps_url": "https://maps.app.goo.gl/ncC8NnbASL1HCT4HA",
+    "maps_latlon": [
+      -32.8813815,
+      23.0219134
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-aa65",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Northern valley (Upper Karoo)",
+    "description": "Looks pretty much the same as the central valley, but the soil is redder and you often see the grass bushes. The Upper Karoo around Williston, Fraserburg, Carnarvon, Victoria West and Britstown.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-aa65.webp",
+    "maps_url": "https://maps.app.goo.gl/vkKEx2WcsRznm7pk8",
+    "maps_latlon": [
+      -31.1451567,
+      22.7857294
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-0914",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Central mountains (Nuweveld–Sneeuberg)",
+    "description": "Looks like the northern and central valleys, but you are in the mountains. The escarpment from Fraserburg past Beaufort West and Murraysburg to Graaff-Reinet (Robert Sobukwe) and Middelburg.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-0914.webp",
+    "maps_url": "https://maps.app.goo.gl/F8A9WyJRVxu5CyCm8",
+    "maps_latlon": [
+      -31.9098238,
+      23.050637
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e3b3",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Carnarvon mountains",
+    "description": "Mountains standing randomly in the desert. Between Williston, Vanwyksvlei and Carnarvon.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-e3b3.webp",
+    "maps_url": "https://maps.app.goo.gl/5DfTra4ffoKGMFM28",
+    "maps_latlon": [
+      -30.8856284,
+      22.3071158
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-c153",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Hilly desert",
+    "description": "Looks like the desert, but is always a little bit hilly. The Kuruman hills, from Kuruman and Kathu via Postmasburg and Griekwastad down to Prieska.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-c153.webp",
+    "maps_url": "https://maps.app.goo.gl/CPmh9zJ4rj6yXWpd9",
+    "maps_latlon": [
+      -28.3435862,
+      22.9580664
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-bb23",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Hopetown mountains",
+    "description": "These mountains sit in the great flatness, just north-west of Hopetown.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-bb23.webp",
+    "maps_url": "https://maps.app.goo.gl/JBsZa3stbrDdxfqV6",
+    "maps_latlon": [
+      -29.4638675,
+      24.0341922
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-5153",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Great flatness",
+    "description": "As the name says, this area is extremely flat. Between Prieska, Hopetown, Douglas, Kimberley and Hartswater.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-5153.webp",
+    "maps_url": "https://maps.app.goo.gl/fhgaxhGq486BGufV7",
+    "maps_latlon": [
+      -28.9947928,
+      24.519467
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-a4d2",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Badlands (Upper Karoo)",
+    "description": "You always see hills around you, and it is very hilly except in some parts (Philipstown area). Careful: the hills can look like the ones around Hopetown. Between De Aar, Colesberg, Philippolis, Burgersdorp and Middelburg.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-a4d2.webp",
+    "maps_url": "https://maps.app.goo.gl/tYXe4Q276mv8F7EZA",
+    "maps_latlon": [
+      -31.0948659,
+      25.5559082
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-06f4",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Big mountain badlands",
+    "description": "Looks the same as the normal badlands, but the mountains are bigger and sharper. Along the Lesotho border around Zastron, Rouxville, Lady Grey, Barkly East and Dordrecht.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-06f4.webp",
+    "maps_url": "https://maps.app.goo.gl/NbWuEgzj3guAExCK9",
+    "maps_latlon": [
+      -30.5642062,
+      27.3102763
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-357d",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Northern part (Kalahari)",
+    "description": "This area looks like Botswana. The Kalahari north of Kuruman, up to the Botswana border.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-357d.webp",
+    "maps_url": "https://maps.app.goo.gl/FMdE8e6EXQ4t9pdPA",
+    "maps_latlon": [
+      -25.8724297,
+      23.1330347
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-52d6",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Gqeberha area",
+    "description": "Looks like the typical safari area you would imagine, and also similar to the backside mountains. The plateau inland of Gqeberha, from Steytlerville and Jansenville to Kirkwood, Addo and Paterson.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-52d6.webp",
+    "maps_url": "https://maps.app.goo.gl/XDKE4vZZxiU24Ubd7",
+    "maps_latlon": [
+      -33.0984311,
+      26.1981803
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-5418",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Southeast coast",
+    "description": "Looks like a mix of the wheat hills and the Gqeberha area. The coast from Alexandria via Port Alfred to East London (KuGompo City).",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-5418.webp",
+    "maps_url": "https://maps.app.goo.gl/PcSxnKAuUPA4HLgq9",
+    "maps_latlon": [
+      -33.4465224,
+      26.1659023
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-42b9",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Eastern Cape mountains",
+    "description": "The mountains you often see from the Gqeberha area, but here you are in them rather than on the plateau: hillier, with less vegetation. Around Cradock (Nxuba) and Mortimer, and from Bedford to Fort Beaufort (KwaMaqoma) and Hogsback.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-42b9.webp",
+    "maps_url": "https://maps.app.goo.gl/GUVpHZRk4uVVCm9x5",
+    "maps_latlon": [
+      -32.5127494,
+      25.7494051
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e6bc",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Komani area",
+    "description": "Looks similar to the badlands, but with far more vegetation. Around Queenstown (Komani), from Tarkastad and Sterkstroom to Whittlesea and Cathcart.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-e6bc.webp",
+    "maps_url": "https://maps.app.goo.gl/7PemUJz17mQ4JUEW9",
+    "maps_latlon": [
+      -32.1917029,
+      26.9652948
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-9007",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Stutterheim area",
+    "description": "A mix of the highlands south of Lesotho and the southeast coast. Between Cathcart, Stutterheim, King William's Town (Qonce) and the coast north-east of East London.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-9007.webp",
+    "maps_url": "https://maps.app.goo.gl/GfQPJM3y41NprB2U8",
+    "maps_latlon": [
+      -32.6382592,
+      27.6578145
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-a5c4",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Western savannah",
+    "description": "Looks a bit like the northern part (Kalahari), but with far more vegetation and redder soil. From Kuruman and Hartswater past Vryburg and Stella to Mahikeng.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-a5c4.webp",
+    "maps_url": "https://maps.app.goo.gl/Qk5usfetEnvxkV8T6",
+    "maps_latlon": [
+      -26.1363356,
+      25.370349
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-ac6f",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Bloemfontein area",
+    "description": "Either flat or hilly, and you always see random single mountains in the background. The Free State from Kimberley and Petrusburg past Bloemfontein to the Lesotho border near Maseru.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-ac6f.webp",
+    "maps_url": "https://maps.app.goo.gl/vs1JTevpDGg5bBy3A",
+    "maps_latlon": [
+      -29.4540927,
+      25.9443899
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-cdb8",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Underberg area",
+    "description": "Very hilly too, but unlike the east coast it has far less vegetation, and you often see tree plantations. The southern Drakensberg foothills from Underberg to Ixopo and Richmond, north of Kokstad.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-cdb8.webp",
+    "maps_url": "https://maps.app.goo.gl/uG18vfHeWJuKs6WR6",
+    "maps_latlon": [
+      -29.8705484,
+      29.4887832
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-fa56",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "KZN badlands",
+    "description": "Like the badlands, and a bit like the highlands south of Lesotho, but it looks hotter because it is lower. Inland KwaZulu-Natal from Newcastle and Ladysmith (uMnambithi) to Greytown, Ulundi and the hills above Pietermaritzburg.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-fa56.webp",
+    "maps_url": "https://maps.app.goo.gl/mLGqAjWXjN2HeNWe7",
+    "maps_latlon": [
+      -28.9393684,
+      29.6005873
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-fb98",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Eswatini border",
+    "description": "Either hilly or flat. The hilly part looks like the KZN badlands but far more jungly; the flatter part has many tree plantations. West of Eswatini from Badplaas to Amsterdam and Piet Retief, and south of it to Pongola and Nongoma.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-fb98.webp",
+    "maps_url": "https://maps.app.goo.gl/JYt1U1zJZ8EGPJ6x8",
+    "maps_latlon": [
+      -27.2958989,
+      30.8083155
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1602",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Klerksdorp hills",
+    "description": "The low hills you also see around Kuruman, but with the maize, pea and sunflower fields of the Highveld. Around Klerksdorp, Stilfontein and Potchefstroom, south to Viljoenskroon.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-1602.webp",
+    "maps_url": "https://maps.app.goo.gl/812fg2WbzEJXQnfm8",
+    "maps_latlon": [
+      -26.8355924,
+      27.2638682
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-e2b2",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Gauteng highlands",
+    "description": "Very similar to the northern highlands, but with far redder soil and random rocks lying around. East of Pretoria and Johannesburg, from Cullinan via Delmas, Nigel and Heidelberg to Vereeniging.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-e2b2.webp",
+    "maps_url": "https://maps.app.goo.gl/jQtgo1SwCaoo7rBq6",
+    "maps_latlon": [
+      -26.0851153,
+      28.6196085
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-a624",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Gauteng ridge (Magaliesberg)",
+    "description": "You always see the Gauteng ridge, the Magaliesberg. From Koster and Derby past Rustenburg and Magaliesburg to Hartbeespoort and Pretoria.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-a624.webp",
+    "maps_url": "https://maps.app.goo.gl/gQAYDs7SCGt8MvDr6",
+    "maps_latlon": [
+      -25.8847235,
+      27.3823731
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-c436",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Savannah mountains",
+    "description": "Looks like the savannah, just with mountains all around. The Waterberg and the Bushveld ranges between Lephalale, Thabazimbi, Mokopane, Groblersdal and Marble Hall.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-c436.webp",
+    "maps_url": "https://maps.app.goo.gl/jahrrHHKqNMy6oky9",
+    "maps_latlon": [
+      -24.6711792,
+      27.3790726
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-0aab",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "The savannah (Limpopo)",
+    "description": "Recognisable by the typical savannah vegetation, with much deeper red soil and denser vegetation than the western savannah. You often see the pipe cactus. Limpopo from the Botswana border near Lephalale and Alldays to Musina, Louis Trichardt and Polokwane.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-0aab.webp",
+    "maps_url": "https://maps.app.goo.gl/ireaZY83TUytj32WA",
+    "maps_latlon": [
+      -23.806362,
+      27.19285
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-9f73",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Limpopo valley (Springbok Flats)",
+    "description": "Very similar to the savannah, but the vegetation is less dense and you often have fields next to the road. The Springbok Flats between Pretoria, Bela-Bela, Modimolle and Mokopane.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-9f73.webp",
+    "maps_url": "https://maps.app.goo.gl/HUyc9FmJnVDAF7BA6",
+    "maps_latlon": [
+      -25.00553,
+      28.409222
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-7b80",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Rustenburg area",
+    "description": "Just a savannah with random mountains always around you. From the Botswana border near Zeerust and Groot Marico past Swartruggens to Rustenburg and Brits.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-7b80.webp",
+    "maps_url": "https://maps.app.goo.gl/Ukpz8hGGuqk8ZG8a9",
+    "maps_latlon": [
+      -25.188602,
+      26.779959
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-5ae1",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Jane Furse highlands",
+    "description": "You are almost always in a town, with random hills around you. Sekhukhuneland, between Lebowakgomo, Jane Furse, Marble Hall and Tafelkop.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-5ae1.webp",
+    "maps_url": "https://maps.app.goo.gl/shmS4Mv88kGwYXDr6",
+    "maps_latlon": [
+      -24.624163,
+      29.737963
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-27eb",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "North ridges (Blouberg–Soutpansberg)",
+    "description": "Here you always see either the Blouberg or the Soutpansberg. Between Senwabarwana (Bochum) and Louis Trichardt (Makhado).",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-27eb.webp",
+    "maps_url": "https://maps.app.goo.gl/aNFnjtjrueLSsQ9p7",
+    "maps_latlon": [
+      -23.048163,
+      29.52118
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-0f9b",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Jakkalsfontein area",
+    "description": "A valley in the Cape backside mountains with deep black soil or sand, sometimes rust-coloured soil, and almost no vegetation. Along the R355 at the western edge of the Tankwa Karoo National Park.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-0f9b.webp",
+    "maps_url": "https://maps.app.goo.gl/C2dYFXEhsS2HAKvn7",
+    "maps_latlon": [
+      -32.471676,
+      19.924052
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-1423",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Venterskroon valley",
+    "description": "Looks similar to the northeast mountains, but the mountains are smaller and you often have high grass next to the road. The hills of the Vredefort Dome east of Potchefstroom, around Venterskroon towards Parys.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-1423.webp",
+    "maps_url": "https://maps.app.goo.gl/4oib8mhXuy1xfBD7A",
+    "maps_latlon": [
+      -26.91873,
+      27.267948
+    ],
+    "overlay": null
+  },
+  {
+    "id": "man-065e",
+    "country": "ZA",
+    "tier": "manual",
+    "title": "Pilanesberg",
+    "description": "Very similar to the savannah mountains and the Rustenburg area, but here you can always see that you are surrounded by mountains: the Pilanesberg crater, next to Sun City.",
+    "category": "landscape",
+    "source_url": "https://docs.google.com/document/d/1XNiQp5MS-0XfY4v2O6LNFxCDd21dkzhKUmA3olXE6d8/edit",
+    "extracted_at": "2026-12-21T15:00:14.426799+00:00",
+    "description_origin": "imported",
+    "origin": "manual",
+    "image": "data/manual/ZA/images/man-065e.webp",
+    "maps_url": "https://maps.app.goo.gl/mDSRy9x3d6eruEkK6",
+    "maps_latlon": [
+      -25.263526,
+      27.10802
+    ],
+    "overlay": null
   }
 ]
